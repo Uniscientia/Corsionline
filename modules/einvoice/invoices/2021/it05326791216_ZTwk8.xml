@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>it</IdPaese>
+        <IdCodice>05326791216</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>5682021</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>XXXXXXX</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>it</IdPaese>
+          <IdCodice>05326791216</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>05326791216</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ASTEROPE SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>via villani seconda traversa n 1</Indirizzo>
+        <CAP>80051</CAP>
+        <Comune>AGEROLA</Comune>
+        <Nazione>it</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>it</IdPaese>
+          <IdCodice>NLLMCR97C62C975A</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Nome>Mariacarmela</Nome>
+          <Cognome>Anelli</Cognome>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>Via Michelangelo Buonarroti 24/D</Indirizzo>
+        <CAP>00000</CAP>
+        <Comune>Noicattaro</Comune>
+        <Nazione>it</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>it</IdPaese>
+          <IdCodice>05823440655</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>EGLOBE SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2021-11-18</Data>
+        <Numero>1506</Numero>
+        <ImportoTotaleDocumento>129.00</ImportoTotaleDocumento>
+        <Causale>Ordine  568-2021</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Rif.</CodiceTipo>
+          <CodiceValore>eipassscelta</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Certificazioni Eipass a scelta  Scegli la tua certificazione Eipass  7 Moduli</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>Pz</UnitaMisura>
+        <PrezzoUnitario>200.00</PrezzoUnitario>
+        <PrezzoTotale>200.00</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <TipoCessionePrestazione>SC</TipoCessionePrestazione>
+        <Descrizione>Sconto 47.13%</Descrizione>
+        <PrezzoUnitario>-94.26</PrezzoUnitario>
+        <PrezzoTotale>-94.26</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>105.74</ImponibileImporto>
+        <Imposta>23.26</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>ASTEROPE SRL</Beneficiario>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>129.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

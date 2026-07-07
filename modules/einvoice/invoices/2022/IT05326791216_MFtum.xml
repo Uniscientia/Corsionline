@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>05326791216</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>2112022</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>05326791216</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>05326791216</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ASTEROPE SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>via villani seconda traversa n 1</Indirizzo>
+        <CAP>80051</CAP>
+        <Comune>AGEROLA</Comune>
+        <Provincia>NA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <CodiceFiscale>MNOPTR69P29G541F</CodiceFiscale>
+        <Anagrafica>
+          <Nome>PIETRO</Nome>
+          <Cognome>MONE</Cognome>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>SP 1 DELLA VANDRA , N. 27</Indirizzo>
+        <CAP>86070</CAP>
+        <Comune>Fornelli</Comune>
+        <Provincia>IS</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>05823440655</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>EGLOBE SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2022-02-25</Data>
+        <Numero>23</Numero>
+        <ImportoTotaleDocumento>399.00</ImportoTotaleDocumento>
+        <Causale>Ordine  211-2022</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Rif.</CodiceTipo>
+          <CodiceValore>INGLESE</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Certificazione British C2  Esame in sede</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>Pz</UnitaMisura>
+        <PrezzoUnitario>343.442623</PrezzoUnitario>
+        <PrezzoTotale>343.442623</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DettaglioLinee>
+        <NumeroLinea>2</NumeroLinea>
+        <TipoCessionePrestazione>SC</TipoCessionePrestazione>
+        <Descrizione>Sconto 4.77%</Descrizione>
+        <PrezzoUnitario>-16.39012518</PrezzoUnitario>
+        <PrezzoTotale>-16.39012518</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>327.05</ImponibileImporto>
+        <Imposta>71.95</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>ASTEROPE SRL</Beneficiario>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>399.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>netreviews</name>
+    <displayName><![CDATA[Recensioni Verificate]]></displayName>
+    <version><![CDATA[7.10.3]]></version>
+    <description><![CDATA[Raccogli, gestisci e pubblica recensioni sui tuoi prodotti e locali ma anche sul tuo brand in pochi click con Recensioni Verificate. Scommetti sulle recensioni dei clienti per aumentare la tua e-reputation e aumentare le tue entrate.]]></description>
+    <author><![CDATA[NetReviews]]></author>
+    <tab><![CDATA[advertising_marketing]]></tab>
+	<confirmUninstall><![CDATA[Sei sicuro di voler disinstallare il Recensioni Verificate modulo?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

@@ -1,0 +1,51 @@
+services:
+  _defaults:
+    public: true
+
+  ##############
+  # Aireviewgenerator
+
+  aireviewgenerator.module:
+    class: aireviewgenerator
+    factory: ['Module', 'getInstanceByName']
+    arguments:
+      - 'aireviewgenerator'
+
+  aireviewgenerator.context:
+    class: Context
+    factory: ['Context', 'getContext']
+
+  #####################
+  # PrestaShop Account
+  aireviewgenerator.ps_accounts_installer:
+    class: 'PrestaShop\PsAccountsInstaller\Installer\Installer'
+    arguments:
+      - '5.0'
+
+  aireviewgenerator.ps_accounts_facade:
+    class: 'PrestaShop\PsAccountsInstaller\Installer\Facade\PsAccounts'
+    arguments:
+      - '@aireviewgenerator.ps_accounts_installer'
+        #####################
+  # PrestaShop Billing
+
+  aireviewgenerator.ps_billings_context_wrapper:
+    class: 'PrestaShopCorp\Billing\Wrappers\BillingContextWrapper'
+    arguments:
+      - '@aireviewgenerator.ps_accounts_facade'
+      - '@aireviewgenerator.context'
+      - false
+
+  aireviewgenerator.ps_billings_facade:
+    class: 'PrestaShopCorp\Billing\Presenter\BillingPresenter'
+    public: true
+    arguments:
+      - '@aireviewgenerator.ps_billings_context_wrapper'
+      - '@aireviewgenerator.module'
+
+  aireviewgenerator.ps_billings_service:
+    class: 'PrestaShopCorp\Billing\Services\BillingService'
+    public: true
+    arguments:
+      - '@aireviewgenerator.ps_billings_context_wrapper'
+      - '@aireviewgenerator.module'

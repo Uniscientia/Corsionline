@@ -1,0 +1,87 @@
+##########################################
+Change Log : V1.3.1 to V1.3.2
+##########################################
+
+## Added Features:
+
+- [+]BO : Added Feature address will sync in real time.
+- [+]BO : Added Feature add company name in salesforce account.
+
+
+
+##########################################
+Change Log : V1.3.0 to V1.3.1
+##########################################
+
+## Fixed bugs:
+
+- [-]BO : Fixed delete all price book when product update to salesforce issue.
+- [-]BO : Fixed contact us data not found on configuration issue fixed.
+
+
+
+##########################################
+Change Log : V1.2.1 to V1.3.0
+##########################################
+
+## Added Features:
+
+- [+]BO : Added Feature admin can select currency for order and product price.
+- [+]BO : Added Feature admin can sync customer by BULK API.
+- [+]BO : Added Feature admin can sync product by BULK API.
+- [+]BO : Added Feature admin can sync order by BULK API.
+
+
+## Fixed bugs:
+
+- [-]BO : Fixed order currency issue.
+- [-]BO : Fixed duplicate contract issue.
+- [-]BO : Fixed order tax issue.
+- [-]BO : Fixed order shipping price issue.
+
+
+
+
+###########################################
+# Change Log V1.2.0 to V1.2.1
+###########################################
+
+## Added Features:
+
+- [+]BO : Added Feature admin can update WSDL file.
+
+## Fixed bugs:
+
+- [-]BO : Fix synchronize deleted product from order bug fixed.
+- [-]FO : Fix language id bug fixed.
+
+
+
+###########################################
+Change Log : V1.1.0 to V1.2.0
+###########################################
+
+## Added Features:
+- [+]BO : Synchronization of Salesforce orders to PrestaShop orders.
+- [+]BO : Synchronization of Salesforce products to PrestaShop products.
+- [+]BO : Automatic order status update on Salesforce.
+- [+]BO : Admin has to set default shipping and payment method.
+- [+]BO : Admin can map Salesforce order status to PrestaShop order status.
+- [+]BO : Admin can check Salesforce id of each synchronized data i.e. Lead, Product, Category and Order.
+- [+]BO : Admin can select default language for data synchronization from PrestaShop to Salesforce.
+- [+]BO : Admin can select default folder for documents.
+- [+]BO : Admin can select default price book for product price.
+
+## Fixed bugs:
+- [+]BO : Fix Order synchronization from Salesforce to PrestaShop bug fixed.
+- [+]BO : Fix Customer address synchronization map bug fixed.
+
+## Improved/changed features:
+- [*]BO : Add customer address id in contact for removing address redundancy.
+
+## update on 20/july/2021
+- bug fixes 
+
+
+
+

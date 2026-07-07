@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>prettyurls</name>
+    <displayName><![CDATA[URL graziosi]]></displayName>
+    <version><![CDATA[2.2.6]]></version>
+    <description><![CDATA[Questo modulo rimuover&agrave; gli ID dagli URL e li render&agrave; SEO friendly.]]></description>
+    <author><![CDATA[FMM Modules]]></author>
+    <tab><![CDATA[seo]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

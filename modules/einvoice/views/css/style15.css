@@ -1,0 +1,111 @@
+.icon-heart:before { content: "\f004"; }
+.icon-handshake:before{ content:"\f2b5"; }
+
+#modal_log .modal-body {
+    max-height: calc(100vh - 212px);
+    overflow-y: auto;
+}
+.bootstrap select.width-xs {
+    width: 100px !important;
+}
+.einvoice .hidden {
+    display: none !important;
+}
+.toolbarBox .process-icon-ei_check_mail {
+    background-image: url('../img/process-icon-refresh.png');
+}
+.toolbarBox .process-icon-einvoice-export {
+    background-image: url('../img/process-icon-export-csv.png');
+}
+
+.einvoice i.orange {
+    color: #ffcc00;
+}
+.delete_message i {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.einvoice_set_status span {
+    text-transform: uppercase;
+}
+.einvoice .block-info {
+    display: block;
+    padding: 10px 0;
+}
+.einvoice .block-info > span:first-child {
+    display: inline-block;
+    width: 80px;
+}
+.einvoice .block-info .valid {
+    color: #00aa00;
+}
+.einvoice .block-info .invalid {
+    color: #dd0000;
+}
+.einvoice .block-info .trying {
+    color: #0000dd;
+}
+.einvoice .EI_PEC_TEST-result > div {
+    margin-top: 10px;
+}
+.einvoice .panel {
+    border: 1px solid #dddddd;
+    font-size: 14px;
+}
+.einvoice .panel .panel-heading {
+    border-bottom: 1px solid #dddddd;
+}
+.text-nowrap {
+    white-space: nowrap;
+}
+.einvoice > fieldset {
+    margin-top: 10px;
+}
+.ei_invoice_status:hover {
+    cursor: pointer;
+}
+.ei_invoice_status .label {
+    padding: 2px 3px;
+    border-radius: 3px;
+}
+
+#ei_invoices_data > input {
+    display: none;
+}
+
+#ei_invoices_data > section {
+    display: none;
+    padding: 37px 0 0;
+}
+
+#ei_invoices_data > label {
+    display: inline-block;
+    margin: 0 0 -1px;
+    padding: 15px 25px;
+    font-weight: 600;
+    text-align: center;
+    border: 1px solid transparent;
+    width: auto;
+    height: 15px;
+}
+
+#ei_invoices_data > label:hover {
+    cursor: pointer;
+}
+
+#ei_invoices_data > input:checked + label {
+    color: #0af;
+    border: 1px solid #abc;
+    border-top: 2px solid #0af;
+    border-bottom: 1px solid transparent;
+}
+
+#tab_sdiaccess:checked ~ #content_sdiaccess,
+#tab_lender:checked ~ #content_lender,
+#tab_fiscal_agent:checked ~ #content_fiscal_agent,
+#tab_transferee:checked ~ #content_transferee,
+#tab_intermediate:checked ~ #content_intermediate,
+#tab_payments:checked ~ #content_payments,
+#tab_extra:checked ~ #content_extra {
+    display: block;
+}

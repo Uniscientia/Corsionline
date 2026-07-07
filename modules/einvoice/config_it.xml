@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>einvoice</name>
+    <displayName><![CDATA[Fatturazione Elettronica + Invio SDI]]></displayName>
+    <version><![CDATA[1.1.43]]></version>
+    <description><![CDATA[Genera la fattura elettronica in formato XML e inviala al sistema di interscambio (SDI)]]></description>
+    <author><![CDATA[PrestaBiz]]></author>
+    <tab><![CDATA[administration]]></tab>
+	<confirmUninstall><![CDATA[Vuoi disinstallare questo modulo?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

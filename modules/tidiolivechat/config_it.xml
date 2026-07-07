@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>tidiolivechat</name>
+    <displayName><![CDATA[Chatbots, Live Chat e Messenger di Tidio]]></displayName>
+    <version><![CDATA[1.3.1]]></version>
+    <description><![CDATA[&Egrave; una piattaforma di assistenza clienti multifunzionale che ti consente di generare attivamente pi&ugrave; contatti e vendite grazie alla live chat, i chatbot e l&#039;integrazione di Messenger per offrire un&#039;assistenza clienti di primo livello.]]></description>
+    <author><![CDATA[Tidio LLC]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Perderai tutti i dati relativi a questo modulo. Sei sicuro di voler disinstallare Chatbots, Live Chat e Messenger di Tidio? Si prega di notare che il tuo account Tidio e il piano di abbonamento rimarrà senza alcuna modifica. Per ulteriori informazioni si prega di controllare https://help.tidio.com/docs/uninstall-tidio o contattare il supporto via chat sul nostro sito web https://www.tidio.com]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

@@ -1,0 +1,2 @@
+                                    You left some items in your cartStill want them? Get them before they’re goneItems in your cart:{cart_product_1}Total :{total_cart_incl}CHECKOUT NOWYou got this email because you've started a checkout at shop name but not finished it yet. If you have any questions, please feel free to reach out at:{shop_email}
+                                

@@ -1,0 +1,18 @@
+{% set ei_data = column.options.ModuleClass.getXMLIcons(record['id_xml'], null) %}
+{% set ei_invoice_in_table = column.options.ModuleClass.getColInvoiceInTable() %}
+<div class="btn-group d-flex justify-content-between text-right">
+    {% if ei_data %}
+        {% if ei_invoice_in_table and ei_data.order.invoice_number %}
+        <a class="btn action-download" data-id="{{ ei_data.order.id }}" data-type="{{ ei_data.document_type }}"
+            data-clickable-row="false"
+            title="{% if ei_data.document_type == 'TD04' %}{{ 'Get the XML credit note'|trans({}, 'Modules.Einvoice.Admin') }}{% else %}{{ 'Get the XML invoice'|trans({}, 'Modules.Einvoice.Admin') }}{% endif %}">
+            <img src="{{ column.options.ModuleUri }}views/img/xml-file16.png" />
+        </a>
+        {% endif %}
+        <a class="btn tooltip-link action-view" data-id="{{ ei_data.order.id }}" data-type="{{ ei_data.document_type }}"
+            data-clickable-row="false"
+            title="{% if ei_data.document_type == 'TD04' %}{{ 'View the credit note'|trans({}, 'Modules.Einvoice.Admin') }}{% else %}{{ 'View the invoice'|trans({}, 'Modules.Einvoice.Admin') }}{% endif %}">
+            <i class="material-icons">article</i>
+        </a>
+    {% endif %}
+</div>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>gdprpro</name>
+    <displayName><![CDATA[GDPR Compliance Pro]]></displayName>
+    <version><![CDATA[2.1.13]]></version>
+    <description><![CDATA[Il modulo GDPR assicura la conformit&agrave; con la nuova legislazione GDPR e consentir&agrave; al negozio online di operare 
+legalmente.]]></description>
+    <author><![CDATA[PrestaChamps]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Sei sicuro di voler disinstallare questo fantastico modulo?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

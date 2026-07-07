@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2 http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.2/Schema_del_file_xml_FatturaPA_versione_1.2.xsd" versione="FPR12">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>05326791216</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>4642021</ProgressivoInvio>
+      <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+      <ContattiTrasmittente>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </ContattiTrasmittente>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>05326791216</IdCodice>
+        </IdFiscaleIVA>
+        <CodiceFiscale>05326791216</CodiceFiscale>
+        <Anagrafica>
+          <Denominazione>ASTEROPE SRL</Denominazione>
+        </Anagrafica>
+        <RegimeFiscale>RF01</RegimeFiscale>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>via villani seconda traversa n 1</Indirizzo>
+        <CAP>80051</CAP>
+        <Comune>AGEROLA</Comune>
+        <Provincia>NA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <Contatti>
+        <Telefono>08119285697</Telefono>
+        <Email>contabilita@uniscientia.it</Email>
+      </Contatti>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <DatiAnagrafici>
+        <CodiceFiscale>MMNGLN80D05E131P</CodiceFiscale>
+        <Anagrafica>
+          <Nome>Giuliano</Nome>
+          <Cognome>Ammendola</Cognome>
+        </Anagrafica>
+      </DatiAnagrafici>
+      <Sede>
+        <Indirizzo>via Vittorio Veneto,67</Indirizzo>
+        <CAP>80054</CAP>
+        <Comune>Gragnano</Comune>
+        <Provincia>NA</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+    </CessionarioCommittente>
+    <TerzoIntermediarioOSoggettoEmittente>
+      <DatiAnagrafici>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>05823440655</IdCodice>
+        </IdFiscaleIVA>
+        <Anagrafica>
+          <Denominazione>EGLOBE SRL</Denominazione>
+        </Anagrafica>
+      </DatiAnagrafici>
+    </TerzoIntermediarioOSoggettoEmittente>
+    <SoggettoEmittente>TZ</SoggettoEmittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD01</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2022-07-21</Data>
+        <Numero>63</Numero>
+        <ImportoTotaleDocumento>79.00</ImportoTotaleDocumento>
+        <Causale>Ordine  464-2021</Causale>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <DettaglioLinee>
+        <NumeroLinea>1</NumeroLinea>
+        <CodiceArticolo>
+          <CodiceTipo>Rif.</CodiceTipo>
+          <CodiceValore>irsafcoding</CodiceValore>
+        </CodiceArticolo>
+        <Descrizione>Certificazione Coding  Tipologia  Certificazioni Destinatari  Docenti Durata  200 Ore</Descrizione>
+        <Quantita>1.00</Quantita>
+        <UnitaMisura>Pz</UnitaMisura>
+        <PrezzoUnitario>64.754098</PrezzoUnitario>
+        <PrezzoTotale>64.754098</PrezzoTotale>
+        <AliquotaIVA>22.00</AliquotaIVA>
+      </DettaglioLinee>
+      <DatiRiepilogo>
+        <AliquotaIVA>22.00</AliquotaIVA>
+        <ImponibileImporto>64.75</ImponibileImporto>
+        <Imposta>14.25</Imposta>
+        <EsigibilitaIVA>I</EsigibilitaIVA>
+      </DatiRiepilogo>
+    </DatiBeniServizi>
+    <DatiPagamento>
+      <CondizioniPagamento>TP02</CondizioniPagamento>
+      <DettaglioPagamento>
+        <Beneficiario>ASTEROPE SRL</Beneficiario>
+        <ModalitaPagamento>MP08</ModalitaPagamento>
+        <ImportoPagamento>79.00</ImportoPagamento>
+      </DettaglioPagamento>
+    </DatiPagamento>
+  </FatturaElettronicaBody>
+</p:FatturaElettronica>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>g_customfields</name>
+    <displayName><![CDATA[Custom fields - registration form and checkout]]></displayName>
+    <version><![CDATA[1.0.7]]></version>
+    <description><![CDATA[Le module vous permet d&#039;ajouter des champs suppl&eacute;mentaires au formulaire d&#039;inscription, page de commande.]]></description>
+    <author><![CDATA[Globo Jsc]]></author>
+    <tab><![CDATA[administration]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

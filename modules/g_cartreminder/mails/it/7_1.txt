@@ -1,0 +1,27 @@
+Ciao {customer_firstname},
+
+non perdere l'occasione di investire sul tuo futuro!
+
+Il corso che hai messo nel carrello è ancora disponibile, devi solo cliccare sul pulsante qui sotto e proseguire con l'iscrizione!
+
+Corso selezionato:{cart_product_1}
+
+Completa ora l’iscrizione, per te:
+
+✔ Assistenza e supporto ✔ Lezioni disponibili 24/7 ✔ Materiali sempre accessibili
+
+Se hai domande puoi scriverci a: {shop_email}
+
+Articoli nel carrello:
+
+{cart_product_1}
+
+Totale : 
+
+{total_cart_incl}
+
+ISCRIVITI ORA 
+
+Hai ricevuto questa email perché hai iniziato l’iscrizione a un corso su {nome_negozio} ma non l’hai completata.
+
+Se hai domande puoi scriverci a: {shop_email}

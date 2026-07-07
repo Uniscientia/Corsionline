@@ -1,0 +1,15 @@
+License
+
+Copyright (c) 2017 PS IT Solution
+
+PS IT Solution gives to the purchaser the right to use this software for an undetermined number of websites. 
+The assignment of the right to use does not include, under any circumstances, the right to receive assistance in the installation, 
+configuration and use of the software.
+IT IS ABSOLUTELY FORBIDDEN TO ANY FORM OF PLAGIO, ALTERATION OR ELIMINATION OF THE COPYRIGHT, 
+WHICH MUST ALWAYS REFER TO PAGE SOLUTION, IN THE PERSON OF PIERLUIGI SPAZIANI, AS A SINGLE AUTHOR OF THIS SOFTWARE.
+The above copyright notice and this permission must be included in all copies or substantial parts of the software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS 
+IN THE SOFTWARE.

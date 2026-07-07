@@ -1,0 +1,131 @@
+/**
+* 2010-2022 Webkul.
+*
+* NOTICE OF LICENSE
+*
+* All right is reserved,
+* Please go through this link for complete license : https://store.webkul.com/license.html
+*
+* DISCLAIMER
+*
+* Do not edit or add to this file if you wish to upgrade this module to newer
+* versions in the future. If you wish to customize this module for your
+* needs please refer to https://store.webkul.com/customisation-guidelines/ for more information.
+*
+*  @author    Webkul IN <support@webkul.com>
+*  @copyright 2010-2022 Webkul IN
+*  @license   https://store.webkul.com/license.html
+*/
+.progress {
+	background: red;
+	display: block;
+	height: 20px !important;
+	text-align: center;
+	transition: width .3s;
+}
+
+.progress.hide {
+	opacity: 0;
+	transition: opacity 1.3s;
+}
+
+
+.wk_status_img {
+	float: right;
+	width: 16px;
+	height: 16px;
+	background-repeat: no-repeat;
+	background-position: right center;
+}
+
+.wk_product_msg {
+	float: left;
+	width: 100%;
+}
+
+.wk_status_msg {
+	float: left;
+	width: 100%;
+	padding: 5px;
+	font-size: 14px;
+	margin-bottom: 5px;
+	border: 1px solid black;
+}
+
+.wk_status_msg .wk_status {
+	float: left;
+	width: 80%;
+	margin-bottom: 2px;
+}
+
+.wk_status_msg .wk_item_id {
+	float: left;
+	width: 80%;
+	margin-bottom: 2px;
+}
+
+.wk_status_msg .wk_msg {
+	float: left;
+	width: 80%;
+}
+
+.wk_Failed {
+	border-color: red !important;
+}
+
+.wk_Failed span.wk_st {
+	color: red;
+}
+
+.wk_Success {
+	border-color: green !important;
+}
+
+.wk_Success span.wk_st {
+	color: green;
+}
+
+.wk_warning {
+	float: left;
+	width: 100%;
+	display: none;
+	border: 1px solid red;
+	padding: 5px 5px 0 5px;
+	color: red;
+	margin-bottom: 10px;
+}
+
+.wk_warning .wk_warning_msg {
+	float: left;
+	width: 80%;
+}
+
+.wk_warning img {
+	float: left;
+	vertical-align: middle;
+	margin-right: 5px;
+}
+
+.wk_total {
+	color: green;
+	border-color: green !important;
+}
+
+#wk_p_list {
+	height: 250px !important;
+}
+
+.wk_loader1 {
+	width: 24px;
+	height: 24px;
+	left: 15%;
+	margin-top: -10px;
+	position: absolute;
+	background-repeat: no-repeat;
+	background-position: right center;
+}
+
+.overlay {
+	opacity: 0.6;
+	pointer-events: none;
+}

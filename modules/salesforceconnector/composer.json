@@ -1,0 +1,10 @@
+{
+    "name": "h1/salesforceconnector",
+    "config": {
+        "platform": {
+            "php": "7.1"
+        }
+    },
+    "authors": [],
+    "type": "prestashop-module"
+}

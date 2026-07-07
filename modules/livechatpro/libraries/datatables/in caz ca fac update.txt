@@ -1,0 +1,9 @@
+IN EDITOR:
+modific config.php
+modific driver/mysql.php (PDO)
+
+IN LCP.php
+modific: include('libraries/datatables/Editor-PHP-1.9.1/lib/DataTables.php');
+
+IN datatables
+adaug folder translations/

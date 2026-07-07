@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>productcontact</name>
+    <displayName><![CDATA[Contatto Prodotto]]></displayName>
+    <version><![CDATA[2.1.0]]></version>
+    <description><![CDATA[Consentire agli utenti di contattarti se hanno qualsiasi domanda su un prodotto.]]></description>
+    <author><![CDATA[FMM Modules]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

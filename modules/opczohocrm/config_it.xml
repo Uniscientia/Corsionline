@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>opczohocrm</name>
+    <displayName><![CDATA[Zoho Crm Connector]]></displayName>
+    <version><![CDATA[1.1.0]]></version>
+    <description><![CDATA[Zoho Crm Connector module allows you to sync your data from PrestaShop to Zoho Crm. The module provides the syncing of customers, products and orders.]]></description>
+    <author><![CDATA[Opencart City]]></author>
+    <tab><![CDATA[]]></tab>
+	<confirmUninstall><![CDATA[Are you sure you want to uninstall?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

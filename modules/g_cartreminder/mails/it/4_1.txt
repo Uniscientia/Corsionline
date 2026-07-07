@@ -1,0 +1,16 @@
+                                    {customer_firstname}, Abbiamo notato che hai lasciato qualcosa nel tuo carrello.
+
+Completa il tuo acquisto ora e approfitta di un ulteriore sconto speciale del 7% 
+
+7% DI SCONTO SUL TUO ORDINE
+
+Utilizza questo codice promo RITORNA7
+
+Affrettati, scade presto!
+
+L'importo totale dei tuoi prodotti è {total_cart_incl} e non è troppo tardi per completare l'acquisto! Tutti i prodotti ti stanno ancora aspettando.
+
+Controlla ora
+
+Hai ricevuto questa email perché hai iniziato un checkout al nome del negozio ma non l'hai ancora completato. Se avete domande, non esitate a contattarci.
+                                

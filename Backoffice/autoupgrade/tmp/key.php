@@ -1,0 +1,2 @@
+<?php
+$key = "wg817r20471TesmQ2K1WmCVGU2SJH2Cth8Om836GMwSI5U2oX4zsAdiYpPZwZ2vk";

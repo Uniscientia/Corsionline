@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>aireviewgenerator</name>
+    <displayName><![CDATA[AI Review Generator]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Prestashop AI Review Generator - Generate and add reviews to all products based on AI]]></description>
+    <author><![CDATA[FMM Modules]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Are you Sure ?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

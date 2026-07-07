@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>likeboxfree</name>
+    <displayName><![CDATA[Fanpage Like Box Free]]></displayName>
+    <version><![CDATA[2.4]]></version>
+    <description><![CDATA[Questo modulo aggiungere speciale blocco &quot;LikeBox&quot; con la fanpage su Facebook. Ora tutti possono piace la tua fanpage facebook!]]></description>
+    <author><![CDATA[MyPresta.eu]]></author>
+    <tab><![CDATA[social_networks]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

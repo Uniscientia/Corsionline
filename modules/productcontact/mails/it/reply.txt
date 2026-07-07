@@ -1,0 +1,12 @@
+[{shop_url}] 
+
+Hi {fname} {lname},
+
+Reply to your request for product : {product}
+
+Your Request : {request}
+
+Moderator Reply : {reply}
+
+Click here to view this item: {product}
+PrestaShop(tm) [http://www.prestashop.com/] 

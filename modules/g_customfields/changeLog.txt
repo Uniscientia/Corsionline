@@ -1,0 +1,8 @@
+v1.0.7----------------------
+Fix Bug display fields custom on customer in prestashop version 1.7.6
+v1.0.6----------------------
+Fix Bug in php 7.2
+v1.0.5----------------------
+Update module for GDPR
+v1.04-----------------------
+Fixed JS error

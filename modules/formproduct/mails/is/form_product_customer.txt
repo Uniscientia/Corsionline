@@ -1,0 +1,22 @@
+Hello ,
+
+{names} will ask you about this product :
+
+{Prod}
+
+Link Product: {product_link}
+
+Email: {emails}
+
+Phone: {phone}
+
+Preference: {choice}
+
+Here's his request :
+{questions}
+
+{shop_name} - {shop_url}
+
+
+
+{shop_url} realized with PrestaShop™

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>nexixpay</name>
+    <displayName><![CDATA[Nexi XPay]]></displayName>
+    <version><![CDATA[7.3.0]]></version>
+    <description><![CDATA[Modulo di pagamento per carte di pagamento e metodi alternativi tramite Nexi.]]></description>
+    <author><![CDATA[Nexi Payments SpA]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+	<confirmUninstall><![CDATA[Sicuro di vuole disintallare]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

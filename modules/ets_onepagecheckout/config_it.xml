@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>ets_onepagecheckout</name>
+    <displayName><![CDATA[One Page Checkout]]></displayName>
+    <version><![CDATA[2.2.8]]></version>
+    <description><![CDATA[One Page Checkout semplifica i passaggi predefiniti PrestaShop per il checkout e aiuta i clienti a eseguire il checkout in modo pi&ugrave; rapido, veloce e sicuro riducendo al tempo stesso l&rsquo;abbandono del carrello e aumentando il tasso di conversione]]></description>
+    <author><![CDATA[ETS-Soft]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

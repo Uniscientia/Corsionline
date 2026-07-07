@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>giftcard</name>
+    <displayName><![CDATA[Gift Card]]></displayName>
+    <version><![CDATA[1.8.7]]></version>
+    <description><![CDATA[Questo modulo permette di creare gift card nel tuo negozio. I clienti possono ordinarle e inviarle come regalo a chiunque.]]></description>
+    <author><![CDATA[FMM Modules]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Sei sicuro di voler disinstallare?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

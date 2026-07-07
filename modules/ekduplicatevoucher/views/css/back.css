@@ -1,0 +1,13 @@
+/**
+ * We offer the best and most useful modules PrestaShop and modifications for your online store. 
+ *
+ * We are experts and professionals in PrestaShop
+ *
+ * @author    eKumba <hola@ekumba.es> 
+ * @copyright 2011-2017 eKumba
+ * @license    http://opensource.org/licenses/afl-3.0.php  Academic Free License (AFL 3.0)
+ */
+
+#ekduplicatevoucher-configure > .moduleconfig-header h2 {
+    margin-top: 0 !important;
+}

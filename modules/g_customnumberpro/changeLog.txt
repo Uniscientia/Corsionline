@@ -1,0 +1,7 @@
+v1.1.0
+- merge the module for Prestashop 1.7 and prestashop 1.6 to one package.
+- Fix bugs on Prestashop 1.7
+- Fix bugs on PHP 7
+v1.0.2 [New feature] add counter variable
+v1.0.1 [New feature] custom order number
+v1.0 Module release

@@ -1,0 +1,24 @@
+Bonjour ,
+
+{names} vous questionne sur ce produit :
+
+{prod}
+
+Lien Produit : {product_link}
+
+Email : {emails}
+
+Téléphone : {phone}
+
+Entreprise : {company}
+
+Préférence : {choix}
+
+Voici sa question:
+{questions}
+
+{shop_name} - {shop_url}
+
+
+
+{shop_url} réalisé avec PrestaShop™

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>g_cartreminder</name>
+    <displayName><![CDATA[Abandoned Cart Reminder 5 in 1]]></displayName>
+    <version><![CDATA[2.0.1]]></version>
+    <description><![CDATA[Il modulo consente di inviare e-mail di promemoria automatico o manuale al cliente che ha abbandonato il carrello. Puoi certamente acquisire ulteriori vendite con il metodo di remarketing.]]></description>
+    <author><![CDATA[Globo Jsc]]></author>
+    <tab><![CDATA[advertising_marketing]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>

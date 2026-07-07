@@ -1,0 +1,112 @@
+/*****************1.7***************/
+/* #products .thumbnail-container,
+.featured-products .thumbnail-container,
+.product-accessories .thumbnail-container,
+.product-miniature .thumbnail-container {
+  height: 481px;
+} */
+.product-miniature .product-description {
+  height: auto !important;
+  margin-bottom: 12px;
+  text-align: center;
+}
+#products .variant-links,
+.featured-products .variant-links,
+.product-accessories .variant-links,
+.product-miniature .variant-links {
+  margin-top: 6px;
+}
+.product-miniature .product-description .discount-percentage {
+  top: -165px !important;
+}
+.product-miniature ul {
+  margin-bottom: 0px;
+}
+.quick-view {
+  position: absolute;
+}
+.quantity-radio {
+  margin: 7px 0px 7px 0px;
+}
+.quantity-radio li {
+  display: inline-block;
+  margin-right: 8px;
+}
+.quantity-color input.checked + span,
+.quantity-radio input.checked + span {
+  border: 2px solid #232323;
+}
+.featured-products .thumbnail-container:hover .highlighted-informations,
+.product-miniature .thumbnail-container:hover .highlighted-informations {
+  bottom: inherit !important;
+}
+.featured-products .highlighted-informations .quick-view,
+.product-miniature .highlighted-informations .quick-view {
+  display: none;
+}
+.product-miniature .highlighted-informations {
+  box-shadow: none;
+}
+.error-quantity {
+  color: #e4752b;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 13px;
+}
+input:invalid,
+input:-moz-ui-invalid {
+  box-shadow: none;
+}
+/********1.6 *********/
+ul.list li .ajax_add_to_cart_quantity {
+  margin-top: 10px;
+}
+.button-container .attribute_select {
+  width: 120px !important;
+  margin: 0 auto;
+}
+.button-container .selector {
+  margin: 0 auto;
+}
+.quantity-color {
+  margin-top: 10px;
+}
+.quantity-color li {
+  margin: 0 3px 3px 0;
+  display: inline;
+}
+.color_to_pick_list .selected {
+  border: 2px solid #232323;
+}
+.color-list-container ul li a {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  margin: 1px;
+}
+.block-attributes .attribute_list .selector {
+  margin: 0 auto;
+  margin-bottom: 5px;
+  width: 60% !important;
+}
+.block-attributes .attribute_list .selector span {
+  width: 100% !important;
+}
+.product-container .hook-reviews {
+  margin-bottom: 2px;
+}
+ul.product_list.grid > li .product-container h5 {
+  min-height: 51px;
+}
+.product-container .color_to_pick_list {
+  display: none;
+}
+.product-container .attribute_list .color_to_pick_list {
+  display: block;
+}
+ul.product_list .color-list-container {
+  margin-bottom: 0px;
+}
+ul.product_list.grid > li .product-container h5 {
+  padding: 0 15px 2px 15px;
+}

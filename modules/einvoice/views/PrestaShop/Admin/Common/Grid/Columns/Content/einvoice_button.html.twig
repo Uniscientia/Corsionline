@@ -1,0 +1,5 @@
+{% set login_link = column.options.ModuleClass.getLink(record['id_customer']) %}
+<a href="{{ login_link  }}"
+target="_blank" class="btn btn-primary pointer">
+    <i class="icon-user"></i> {{ column.options.custom_text }}
+</a>

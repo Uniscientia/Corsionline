@@ -1,0 +1,35 @@
+Ciao {customer_firstname},
+
+abbiamo notato che hai lasciato alcuni articoli nel carrello. Nessun problema — sono ancora lì che ti aspettano!
+
+Per aiutarti a completare il tuo ordine, ti regaliamo uno sconto del 5% valido per le prossime 24 ore.
+
+Usa il codice: CART5
+
+Valido per 24 ore dalla ricezione di questa email ⏳
+
+Ti basta un clic per finalizzare l’acquisto!
+
+Corso selezionato:
+
+{cart_product_1}
+
+Completa ora l’iscrizione, per te:
+
+✔ Assistenza e supporto ✔ Lezioni disponibili 24/7 ✔ Materiali sempre accessibili
+
+Se hai domande puoi scriverci a: {shop_email}
+
+Articoli nel carrello:
+
+{cart_product_1}
+
+Totale : 
+
+{total_cart_incl}
+
+ISCRIVITI ORA 
+
+Hai ricevuto questa email perché hai iniziato l’iscrizione a un corso su {nome_negozio} ma non l’hai completata.
+
+Se hai domande puoi scriverci a: {shop_email}

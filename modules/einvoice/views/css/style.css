@@ -1,0 +1,62 @@
+.icon-heart:before { content: "\f004"; }
+.icon-handshake:before{ content:"\f2b5"; }
+
+#modal_log .modal-body {
+    max-height: calc(100vh - 212px);
+    overflow-y: auto;
+}
+.bootstrap select.width-xs {
+    width: 100px !important;
+}
+.einvoice .hidden {
+    display: none !important;
+}
+.einvoice .nav i {
+    width: 25px;
+    text-align: center;
+    font-size: 18px;
+}
+.einvoice .nav i.yellow {
+    color: #ffff00;
+}
+.bootstrap .einvoice .nav-stacked > li {
+    border: 1px solid #ddd;
+    border-radius: 3px;   
+}
+.delete_message i {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.einvoice_set_status span {
+    text-transform: uppercase;
+}
+.einvoice .block-info {
+    display: block;
+    padding: 10px 0;
+}
+.einvoice .block-info > span:first-child {
+    display: inline-block;
+    width: 15%;
+}
+.einvoice .block-info .valid {
+    color: #00aa00;
+}
+.einvoice .block-info .invalid {
+    color: #dd0000;
+}
+.einvoice .block-info .trying {
+    color: #0000dd;
+}
+.einvoice .EI_PEC_TEST-result > div {
+    margin-top: 10px;
+}
+.text-nowrap {
+    white-space: nowrap;
+}
+.ei_invoice_status:hover {
+    cursor: pointer;
+}
+.ei_invoice_status .label {
+    padding: 2px 3px;
+    border-radius: 3px;
+}

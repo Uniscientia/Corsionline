@@ -1,0 +1,5602 @@
+/*
+    * Bootstrap v3.0.0
+    *
+    * Copyright 2013 Twitter, Inc
+    * Licensed under the Apache License v2.0
+    * http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Designed and built with all the love in the world by @mdo and @fat.
+*/
+/* normalize.css v2.1.0 | MIT License | git.io/normalize */
+/*Compatibility 1.6 panel heading*/
+#content.bootstrap div.einvoice .panel-heading {
+    margin-left: -20px !important;
+    margin-right: -20px !important;
+}
+
+.einvoice {
+    font-family: sans-serif;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    margin: 0;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    /*
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 12px/1.42857;
+    */
+    line-height: 1.428571429;
+    color: #333333;
+    /*background-color: #ffffff;*/
+    /*
+    @font-face {
+        font-family: 'Glyphicons Halflings';
+        src: url("../fonts/glyphicons-halflings-regular.eot");
+        src: url("../fonts/glyphicons-halflings-regular.eot?#iefix") format("embedded-opentype"), url("../fonts/glyphicons-halflings-regular.woff") format("woff"), url("../fonts/glyphicons-halflings-regular.ttf") format("truetype"), url("../fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular") format("svg");
+    }
+    */
+
+    @-webkit-keyframes progress-bar-stripes {
+        from {
+            background-position: 40px 0;
+        }
+
+        to {
+            background-position: 0 0;
+        }
+    }
+
+    @-moz-keyframes progress-bar-stripes {
+        from {
+            background-position: 40px 0;
+        }
+
+        to {
+            background-position: 0 0;
+        }
+    }
+
+    @-o-keyframes progress-bar-stripes {
+        from {
+            background-position: 0 0;
+        }
+
+        to {
+            background-position: 40px 0;
+        }
+    }
+
+    @keyframes progress-bar-stripes {
+        from {
+            background-position: 40px 0;
+        }
+
+        to {
+            background-position: 0 0;
+        }
+    }
+
+    @-ms-viewport {
+        width: device-width;
+    }
+
+}
+.einvoice article, .einvoice aside, .einvoice details, .einvoice figcaption, .einvoice figure, .einvoice footer, .einvoice header, .einvoice hgroup, .einvoice main, .einvoice nav, .einvoice section, .einvoice summary {
+    display: block;
+}
+.einvoice audio, .einvoice canvas, .einvoice video {
+    display: inline-block;
+}
+.einvoice audio:not([controls]) {
+    display: none;
+    height: 0;
+}
+.einvoice [hidden] {
+    display: none;
+}
+.einvoice a:focus {
+    outline: thin dotted;
+}
+.einvoice a:active, .einvoice a:hover {
+    outline: 0;
+}
+.einvoice h1 {
+    margin: 0.67em 0;
+    font-size: 2em;
+}
+.einvoice abbr[title] {
+    border-bottom: 1px dotted;
+}
+.einvoice b, .einvoice strong {
+    font-weight: bold;
+}
+.einvoice dfn {
+    font-style: italic;
+}
+.einvoice hr {
+    height: 0;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box;
+}
+.einvoice mark {
+    color: #000;
+    background: #ff0;
+}
+.einvoice code, .einvoice kbd, .einvoice pre, .einvoice samp {
+    font-family: monospace, serif;
+    font-size: 1em;
+}
+.einvoice pre {
+    white-space: pre-wrap;
+}
+.einvoice q {
+    quotes: "\201C" "\201D" "\2018" "\2019";
+}
+.einvoice small {
+    font-size: 80%;
+}
+.einvoice sub {
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+}
+.einvoice sup {
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+    top: -0.5em;
+}
+.einvoice sub {
+    bottom: -0.25em;
+}
+.einvoice img {
+    border: 0;
+}
+.einvoice svg:not(:root) {
+    overflow: hidden;
+}
+.einvoice figure {
+    margin: 0;
+}
+.einvoice fieldset {
+    padding: 0.35em 0.625em 0.75em;
+    margin: 0 2px;
+    border: 1px solid #c0c0c0;
+}
+.einvoice legend {
+    padding: 0;
+    border: 0;
+}
+.einvoice button, .einvoice input, .einvoice select, .einvoice textarea {
+    margin: 0;
+    font-family: inherit;
+    font-size: 100%;
+}
+.einvoice button, .einvoice input {
+    line-height: normal;
+}
+.einvoice button, .einvoice select {
+    text-transform: none;
+}
+.einvoice button, .einvoice input[type="button"] {
+    cursor: pointer;
+    -webkit-appearance: button;
+}
+.einvoice input[type="reset"], .einvoice input[type="submit"] {
+    cursor: pointer;
+    -webkit-appearance: button;
+}
+.einvoice button[disabled], .einvoice input[disabled] {
+    cursor: default;
+}
+.einvoice input[type="checkbox"], .einvoice input[type="radio"] {
+    padding: 0;
+    box-sizing: border-box;
+}
+.einvoice input[type="search"] {
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box;
+    -webkit-appearance: textfield;
+}
+.einvoice input[type="search"]::-webkit-search-cancel-button, .einvoice input[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+.einvoice button::-moz-focus-inner, .einvoice input::-moz-focus-inner {
+    padding: 0;
+    border: 0;
+}
+.einvoice textarea {
+    overflow: auto;
+    vertical-align: top;
+}
+.einvoice table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+@media print {
+    .einvoice {
+        @page {
+            margin: 2cm .5cm;
+        }
+
+    }
+    .einvoice * {
+        color: #000 !important;
+        text-shadow: none !important;
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+    .einvoice a {
+        text-decoration: underline;
+    }
+    .einvoice a:visited {
+        text-decoration: underline;
+    }
+    .einvoice a[href]:after {
+        content: " (" attr(href) ")";
+    }
+    .einvoice abbr[title]:after {
+        content: " (" attr(title) ")";
+    }
+    .einvoice .ir a:after {
+        content: "";
+    }
+    .einvoice a[href^="javascript:"]:after, .einvoice a[href^="#"]:after {
+        content: "";
+    }
+    .einvoice pre, .einvoice blockquote {
+        border: 1px solid #999;
+        page-break-inside: avoid;
+    }
+    .einvoice thead {
+        display: table-header-group;
+    }
+    .einvoice tr {
+        page-break-inside: avoid;
+    }
+    .einvoice img {
+        page-break-inside: avoid;
+        max-width: 100% !important;
+    }
+    .einvoice p, .einvoice h2, .einvoice h3 {
+        orphans: 3;
+        widows: 3;
+    }
+    .einvoice h2, .einvoice h3 {
+        page-break-after: avoid;
+    }
+    .einvoice .navbar {
+        display: none;
+    }
+    .einvoice .table td, .einvoice .table th {
+        background-color: #fff !important;
+    }
+    .einvoice .btn .caret, .einvoice .dropup .caret {
+        border-top-color: #000 !important;
+    }
+    .einvoice .label {
+        border: 1px solid #000;
+    }
+    .einvoice .table {
+        border-collapse: collapse !important;
+    }
+    .einvoice .table-bordered th, .einvoice .table-bordered td {
+        border: 1px solid #ddd !important;
+    }
+}
+.einvoice * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.einvoice *:before, .einvoice *:after {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.einvoice input, .einvoice button, .einvoice select, .einvoice textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+.einvoice button, .einvoice input, .einvoice select[multiple], .einvoice textarea {
+    background-image: none;
+}
+.einvoice a {
+    color: #428bca;
+    text-decoration: none;
+}
+.einvoice a:hover {
+    color: #2a6496;
+    text-decoration: underline;
+}
+.einvoice a:focus {
+    color: #2a6496;
+    text-decoration: underline;
+    outline: thin dotted #333;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+.einvoice img {
+    vertical-align: middle;
+}
+.einvoice .img-responsive {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+.einvoice .img-rounded {
+    border-radius: 6px;
+}
+.einvoice .img-thumbnail {
+    display: inline-block;
+    height: auto;
+    max-width: 100%;
+    padding: 4px;
+    line-height: 1.428571429;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    -webkit-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+}
+.einvoice .img-circle {
+    border-radius: 50%;
+}
+.einvoice hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 0;
+    border-top: 1px solid #eeeeee;
+}
+.einvoice .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+}
+.einvoice p {
+    margin: 0 0 10px;
+}
+.einvoice .lead {
+    margin-bottom: 20px;
+    font-size: 16.099999999999998px;
+    font-weight: 200;
+    line-height: 1.4;
+}
+@media (min-width: 768px) {
+    .einvoice .lead {
+        font-size: 21px;
+    }
+}
+.einvoice small {
+    font-size: 85%;
+}
+.einvoice cite {
+    font-style: normal;
+}
+.einvoice .text-muted {
+    color: #999999;
+}
+.einvoice .text-primary {
+    color: #428bca;
+}
+.einvoice .text-warning {
+    color: #c09853;
+}
+.einvoice .text-danger {
+    color: #b94a48;
+}
+.einvoice .text-success {
+    color: #468847;
+}
+.einvoice .text-info {
+    color: #3a87ad;
+}
+.einvoice .text-left {
+    text-align: left;
+}
+.einvoice .text-right {
+    text-align: right;
+}
+.einvoice .text-center {
+    text-align: center;
+}
+.einvoice h1, .einvoice h2, .einvoice h3, .einvoice h4, .einvoice h5, .einvoice h6, .einvoice .h1, .einvoice .h2, .einvoice .h3, .einvoice .h4, .einvoice .h5, .einvoice .h6 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    line-height: 1.1;
+}
+.einvoice h1 small, .einvoice h2 small, .einvoice h3 small, .einvoice h4 small, .einvoice h5 small, .einvoice h6 small, .einvoice .h1 small, .einvoice .h2 small, .einvoice .h3 small, .einvoice .h4 small, .einvoice .h5 small, .einvoice .h6 small {
+    font-weight: normal;
+    line-height: 1;
+    color: #999999;
+}
+.einvoice h1, .einvoice h2, .einvoice h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.einvoice h4, .einvoice h5, .einvoice h6 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.einvoice h1, .einvoice .h1 {
+    font-size: 36px!important;
+}
+.einvoice h2, .einvoice .h2 {
+    font-size: 30px!important;
+}
+.einvoice h3, .einvoice .h3 {
+    font-size: 24px!important;
+}
+.einvoice h4, .einvoice .h4 {
+    font-size: 18px!important;
+}
+.einvoice h5, .einvoice .h5 {
+    font-size: 14px!important;
+}
+.einvoice h6, .einvoice .h6 {
+    font-size: 12px!important;
+}
+.einvoice h1 small, .einvoice .h1 small {
+    font-size: 24px;
+}
+.einvoice h2 small, .einvoice .h2 small {
+    font-size: 18px;
+}
+.einvoice h3 small, .einvoice .h3 small, .einvoice h4 small, .einvoice .h4 small {
+    font-size: 14px;
+}
+.einvoice .page-header {
+    padding-bottom: 9px;
+    margin: 40px 0 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+.einvoice ul, .einvoice ol {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.einvoice ul ul, .einvoice ol ul, .einvoice ul ol, .einvoice ol ol {
+    margin-bottom: 0;
+}
+.einvoice .list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+.einvoice .list-inline {
+    padding-left: 0;
+    list-style: none;
+}
+.einvoice .list-inline > li {
+    display: inline-block;
+    padding-right: 5px;
+    padding-left: 5px;
+}
+.einvoice dl {
+    margin-bottom: 20px;
+}
+.einvoice dt, .einvoice dd {
+    line-height: 1.428571429;
+}
+.einvoice dt {
+    font-weight: bold;
+}
+.einvoice dd {
+    margin-left: 0;
+}
+@media (min-width: 768px) {
+    .einvoice .dl-horizontal dt {
+        float: left;
+        width: 160px;
+        overflow: hidden;
+        clear: left;
+        text-align: right;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .einvoice .dl-horizontal dd {
+        margin-left: 180px;
+    }
+    .einvoice .dl-horizontal dd:before {
+        display: table;
+        content: " ";
+    }
+    .einvoice .dl-horizontal dd:after {
+        display: table;
+        content: " ";
+        clear: both;
+    }
+    .einvoice .dl-horizontal dd:before {
+        display: table;
+        content: " ";
+    }
+    .einvoice .dl-horizontal dd:after {
+        display: table;
+        content: " ";
+        clear: both;
+    }
+}
+.einvoice abbr[title], .einvoice abbr[data-original-title] {
+    cursor: help;
+    border-bottom: 1px dotted #999999;
+}
+.einvoice abbr.initialism {
+    font-size: 90%;
+    text-transform: uppercase;
+}
+.einvoice blockquote {
+    padding: 10px 20px;
+    margin: 0 0 20px;
+    border-left: 5px solid #eeeeee;
+}
+.einvoice blockquote p {
+    font-size: 17.5px;
+    font-weight: 300;
+    line-height: 1.25;
+}
+.einvoice blockquote p:last-child {
+    margin-bottom: 0;
+}
+.einvoice blockquote small {
+    display: block;
+    line-height: 1.428571429;
+    color: #999999;
+}
+.einvoice blockquote small:before {
+    content: '\2014 \00A0';
+}
+.einvoice blockquote.pull-right {
+    padding-right: 15px;
+    padding-left: 0;
+    border-right: 5px solid #eeeeee;
+    border-left: 0;
+}
+.einvoice blockquote.pull-right p {
+    text-align: right;
+}
+.einvoice blockquote.pull-right small {
+    text-align: right;
+}
+.einvoice blockquote.pull-right small:before {
+    content: '';
+}
+.einvoice blockquote.pull-right small:after {
+    content: '\00A0 \2014';
+}
+.einvoice q:before, .einvoice q:after {
+    content: "";
+}
+.einvoice blockquote:before, .einvoice blockquote:after {
+    content: "";
+}
+.einvoice address {
+    display: block;
+    margin-bottom: 20px;
+    font-style: normal;
+    line-height: 1.428571429;
+}
+.einvoice code, .einvoice pre {
+    font-family: Monaco, Menlo, Consolas, "Courier New", monospace;
+}
+.einvoice code {
+    padding: 2px 4px;
+    font-size: 90%;
+    color: #c7254e;
+    white-space: nowrap;
+    background-color: #f9f2f4;
+    border-radius: 4px;
+}
+.einvoice pre {
+    display: block;
+    padding: 9.5px;
+    margin: 0 0 10px;
+    font-size: 13px;
+    line-height: 1.428571429;
+    color: #333333;
+    word-break: break-all;
+    word-wrap: break-word;
+    background-color: #f5f5f5;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+.einvoice pre.prettyprint {
+    margin-bottom: 20px;
+}
+.einvoice pre code {
+    padding: 0;
+    font-size: inherit;
+    color: inherit;
+    white-space: pre-wrap;
+    background-color: transparent;
+    border: 0;
+}
+.einvoice .pre-scrollable {
+    max-height: 340px;
+    overflow-y: scroll;
+}
+.einvoice .container {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.einvoice .container:before {
+    display: table;
+    content: " ";
+}
+.einvoice .container:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .container:before {
+    display: table;
+    content: " ";
+}
+.einvoice .container:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .row {
+    margin-right: 0px;
+    margin-left: 0px;
+}
+.einvoice .row:before {
+    display: table;
+    content: " ";
+}
+.einvoice .row:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .row:before {
+    display: table;
+    content: " ";
+}
+.einvoice .row:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .col-xs-1, .einvoice .col-xs-2, .einvoice .col-xs-3, .einvoice .col-xs-4, .einvoice .col-xs-5, .einvoice .col-xs-6, .einvoice .col-xs-7, .einvoice .col-xs-8, .einvoice .col-xs-9, .einvoice .col-xs-10, .einvoice .col-xs-11, .einvoice .col-xs-12, .einvoice .col-sm-1, .einvoice .col-sm-2, .einvoice .col-sm-3, .einvoice .col-sm-4, .einvoice .col-sm-5, .einvoice .col-sm-6, .einvoice .col-sm-7, .einvoice .col-sm-8, .einvoice .col-sm-9, .einvoice .col-sm-10, .einvoice .col-sm-11, .einvoice .col-sm-12, .einvoice .col-md-1, .einvoice .col-md-2, .einvoice .col-md-3, .einvoice .col-md-4, .einvoice .col-md-5, .einvoice .col-md-6, .einvoice .col-md-7, .einvoice .col-md-8, .einvoice .col-md-9, .einvoice .col-md-10, .einvoice .col-md-11, .einvoice .col-md-12, .einvoice .col-lg-1, .einvoice .col-lg-2, .einvoice .col-lg-3, .einvoice .col-lg-4, .einvoice .col-lg-5, .einvoice .col-lg-6, .einvoice .col-lg-7, .einvoice .col-lg-8, .einvoice .col-lg-9, .einvoice .col-lg-10, .einvoice .col-lg-11, .einvoice .col-lg-12 {
+    position: relative;
+    min-height: 1px;
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+}
+.einvoice .col-xs-1, .einvoice .col-xs-2, .einvoice .col-xs-3, .einvoice .col-xs-4, .einvoice .col-xs-5, .einvoice .col-xs-6, .einvoice .col-xs-7, .einvoice .col-xs-8, .einvoice .col-xs-9, .einvoice .col-xs-10, .einvoice .col-xs-11 {
+    float: left;
+}
+.einvoice .col-xs-1 {
+    width: 8.333333333333332%;
+}
+.einvoice .col-xs-2 {
+    width: 16.666666666666664%;
+}
+.einvoice .col-xs-3 {
+    width: 25%;
+}
+.einvoice .col-xs-4 {
+    width: 33.33333333333333%;
+}
+.einvoice .col-xs-5 {
+    width: 41.66666666666667%;
+}
+.einvoice .col-xs-6 {
+    width: 50%;
+}
+.einvoice .col-xs-7 {
+    width: 58.333333333333336%;
+}
+.einvoice .col-xs-8 {
+    width: 66.66666666666666%;
+}
+.einvoice .col-xs-9 {
+    width: 75%;
+}
+.einvoice .col-xs-10 {
+    width: 83.33333333333334%;
+}
+.einvoice .col-xs-11 {
+    width: 91.66666666666666%;
+}
+.einvoice .col-xs-12 {
+    width: 100%;
+}
+@media (min-width: 768px) {
+    .einvoice .container {
+        max-width: 750px;
+    }
+    .einvoice .col-sm-1, .einvoice .col-sm-2, .einvoice .col-sm-3, .einvoice .col-sm-4, .einvoice .col-sm-5, .einvoice .col-sm-6, .einvoice .col-sm-7, .einvoice .col-sm-8, .einvoice .col-sm-9, .einvoice .col-sm-10, .einvoice .col-sm-11 {
+        float: left;
+    }
+    .einvoice .col-sm-1 {
+        width: 8.333333333333332%;
+    }
+    .einvoice .col-sm-2 {
+        width: 16.666666666666664%;
+    }
+    .einvoice .col-sm-3 {
+        width: 25%;
+    }
+    .einvoice .col-sm-4 {
+        width: 33.33333333333333%;
+    }
+    .einvoice .col-sm-5 {
+        width: 41.66666666666667%;
+    }
+    .einvoice .col-sm-6 {
+        width: 50%;
+    }
+    .einvoice .col-sm-7 {
+        width: 58.333333333333336%;
+    }
+    .einvoice .col-sm-8 {
+        width: 66.66666666666666%;
+    }
+    .einvoice .col-sm-9 {
+        width: 75%;
+    }
+    .einvoice .col-sm-10 {
+        width: 83.33333333333334%;
+    }
+    .einvoice .col-sm-11 {
+        width: 91.66666666666666%;
+    }
+    .einvoice .col-sm-12 {
+        width: 100%;
+    }
+    .einvoice .col-sm-push-1 {
+        left: 8.333333333333332%;
+    }
+    .einvoice .col-sm-push-2 {
+        left: 16.666666666666664%;
+    }
+    .einvoice .col-sm-push-3 {
+        left: 25%;
+    }
+    .einvoice .col-sm-push-4 {
+        left: 33.33333333333333%;
+    }
+    .einvoice .col-sm-push-5 {
+        left: 41.66666666666667%;
+    }
+    .einvoice .col-sm-push-6 {
+        left: 50%;
+    }
+    .einvoice .col-sm-push-7 {
+        left: 58.333333333333336%;
+    }
+    .einvoice .col-sm-push-8 {
+        left: 66.66666666666666%;
+    }
+    .einvoice .col-sm-push-9 {
+        left: 75%;
+    }
+    .einvoice .col-sm-push-10 {
+        left: 83.33333333333334%;
+    }
+    .einvoice .col-sm-push-11 {
+        left: 91.66666666666666%;
+    }
+    .einvoice .col-sm-pull-1 {
+        right: 8.333333333333332%;
+    }
+    .einvoice .col-sm-pull-2 {
+        right: 16.666666666666664%;
+    }
+    .einvoice .col-sm-pull-3 {
+        right: 25%;
+    }
+    .einvoice .col-sm-pull-4 {
+        right: 33.33333333333333%;
+    }
+    .einvoice .col-sm-pull-5 {
+        right: 41.66666666666667%;
+    }
+    .einvoice .col-sm-pull-6 {
+        right: 50%;
+    }
+    .einvoice .col-sm-pull-7 {
+        right: 58.333333333333336%;
+    }
+    .einvoice .col-sm-pull-8 {
+        right: 66.66666666666666%;
+    }
+    .einvoice .col-sm-pull-9 {
+        right: 75%;
+    }
+    .einvoice .col-sm-pull-10 {
+        right: 83.33333333333334%;
+    }
+    .einvoice .col-sm-pull-11 {
+        right: 91.66666666666666%;
+    }
+    .einvoice .col-sm-offset-1 {
+        margin-left: 8.333333333333332%;
+    }
+    .einvoice .col-sm-offset-2 {
+        margin-left: 16.666666666666664%;
+    }
+    .einvoice .col-sm-offset-3 {
+        margin-left: 25%;
+    }
+    .einvoice .col-sm-offset-4 {
+        margin-left: 33.33333333333333%;
+    }
+    .einvoice .col-sm-offset-5 {
+        margin-left: 41.66666666666667%;
+    }
+    .einvoice .col-sm-offset-6 {
+        margin-left: 50%;
+    }
+    .einvoice .col-sm-offset-7 {
+        margin-left: 58.333333333333336%;
+    }
+    .einvoice .col-sm-offset-8 {
+        margin-left: 66.66666666666666%;
+    }
+    .einvoice .col-sm-offset-9 {
+        margin-left: 75%;
+    }
+    .einvoice .col-sm-offset-10 {
+        margin-left: 83.33333333333334%;
+    }
+    .einvoice .col-sm-offset-11 {
+        margin-left: 91.66666666666666%;
+    }
+}
+@media (min-width: 992px) {
+    .einvoice .container {
+        max-width: 970px;
+    }
+    .einvoice .col-md-1, .einvoice .col-md-2, .einvoice .col-md-3, .einvoice .col-md-4, .einvoice .col-md-5, .einvoice .col-md-6, .einvoice .col-md-7, .einvoice .col-md-8, .einvoice .col-md-9, .einvoice .col-md-10, .einvoice .col-md-11 {
+        float: left;
+    }
+    .einvoice .col-md-1 {
+        width: 8.333333333333332%;
+    }
+    .einvoice .col-md-2 {
+        width: 16.666666666666664%;
+    }
+    .einvoice .col-md-3 {
+        width: 25%;
+    }
+    .einvoice .col-md-4 {
+        width: 33.33333333333333%;
+    }
+    .einvoice .col-md-5 {
+        width: 41.66666666666667%;
+    }
+    .einvoice .col-md-6 {
+        width: 50%;
+    }
+    .einvoice .col-md-7 {
+        width: 58.333333333333336%;
+    }
+    .einvoice .col-md-8 {
+        width: 66.66666666666666%;
+    }
+    .einvoice .col-md-9 {
+        width: 75%;
+    }
+    .einvoice .col-md-10 {
+        width: 83.33333333333334%;
+    }
+    .einvoice .col-md-11 {
+        width: 91.66666666666666%;
+    }
+    .einvoice .col-md-12 {
+        width: 100%;
+    }
+    .einvoice .col-md-push-0 {
+        left: auto;
+    }
+    .einvoice .col-md-push-1 {
+        left: 8.333333333333332%;
+    }
+    .einvoice .col-md-push-2 {
+        left: 16.666666666666664%;
+    }
+    .einvoice .col-md-push-3 {
+        left: 25%;
+    }
+    .einvoice .col-md-push-4 {
+        left: 33.33333333333333%;
+    }
+    .einvoice .col-md-push-5 {
+        left: 41.66666666666667%;
+    }
+    .einvoice .col-md-push-6 {
+        left: 50%;
+    }
+    .einvoice .col-md-push-7 {
+        left: 58.333333333333336%;
+    }
+    .einvoice .col-md-push-8 {
+        left: 66.66666666666666%;
+    }
+    .einvoice .col-md-push-9 {
+        left: 75%;
+    }
+    .einvoice .col-md-push-10 {
+        left: 83.33333333333334%;
+    }
+    .einvoice .col-md-push-11 {
+        left: 91.66666666666666%;
+    }
+    .einvoice .col-md-pull-0 {
+        right: auto;
+    }
+    .einvoice .col-md-pull-1 {
+        right: 8.333333333333332%;
+    }
+    .einvoice .col-md-pull-2 {
+        right: 16.666666666666664%;
+    }
+    .einvoice .col-md-pull-3 {
+        right: 25%;
+    }
+    .einvoice .col-md-pull-4 {
+        right: 33.33333333333333%;
+    }
+    .einvoice .col-md-pull-5 {
+        right: 41.66666666666667%;
+    }
+    .einvoice .col-md-pull-6 {
+        right: 50%;
+    }
+    .einvoice .col-md-pull-7 {
+        right: 58.333333333333336%;
+    }
+    .einvoice .col-md-pull-8 {
+        right: 66.66666666666666%;
+    }
+    .einvoice .col-md-pull-9 {
+        right: 75%;
+    }
+    .einvoice .col-md-pull-10 {
+        right: 83.33333333333334%;
+    }
+    .einvoice .col-md-pull-11 {
+        right: 91.66666666666666%;
+    }
+    .einvoice .col-md-offset-0 {
+        margin-left: 0;
+    }
+    .einvoice .col-md-offset-1 {
+        margin-left: 8.333333333333332%;
+    }
+    .einvoice .col-md-offset-2 {
+        margin-left: 16.666666666666664%;
+    }
+    .einvoice .col-md-offset-3 {
+        margin-left: 25%;
+    }
+    .einvoice .col-md-offset-4 {
+        margin-left: 33.33333333333333%;
+    }
+    .einvoice .col-md-offset-5 {
+        margin-left: 41.66666666666667%;
+    }
+    .einvoice .col-md-offset-6 {
+        margin-left: 50%;
+    }
+    .einvoice .col-md-offset-7 {
+        margin-left: 58.333333333333336%;
+    }
+    .einvoice .col-md-offset-8 {
+        margin-left: 66.66666666666666%;
+    }
+    .einvoice .col-md-offset-9 {
+        margin-left: 75%;
+    }
+    .einvoice .col-md-offset-10 {
+        margin-left: 83.33333333333334%;
+    }
+    .einvoice .col-md-offset-11 {
+        margin-left: 91.66666666666666%;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .container {
+        max-width: 1170px;
+    }
+    .einvoice .col-lg-1, .einvoice .col-lg-2, .einvoice .col-lg-3, .einvoice .col-lg-4, .einvoice .col-lg-5, .einvoice .col-lg-6, .einvoice .col-lg-7, .einvoice .col-lg-8, .einvoice .col-lg-9, .einvoice .col-lg-10, .einvoice .col-lg-11 {
+        float: left;
+    }
+    .einvoice .col-lg-1 {
+        width: 8.333333333333332%;
+    }
+    .einvoice .col-lg-2 {
+        width: 16.666666666666664%;
+    }
+    .einvoice .col-lg-3 {
+        width: 25%;
+    }
+    .einvoice .col-lg-4 {
+        width: 33.33333333333333%;
+    }
+    .einvoice .col-lg-5 {
+        width: 41.66666666666667%;
+    }
+    .einvoice .col-lg-6 {
+        width: 50%;
+    }
+    .einvoice .col-lg-7 {
+        width: 58.333333333333336%;
+    }
+    .einvoice .col-lg-8 {
+        width: 66.66666666666666%;
+    }
+    .einvoice .col-lg-9 {
+        width: 75%;
+    }
+    .einvoice .col-lg-10 {
+        width: 83.33333333333334%;
+    }
+    .einvoice .col-lg-11 {
+        width: 91.66666666666666%;
+    }
+    .einvoice .col-lg-12 {
+        width: 100%;
+    }
+    .einvoice .col-lg-push-0 {
+        left: auto;
+    }
+    .einvoice .col-lg-push-1 {
+        left: 8.333333333333332%;
+    }
+    .einvoice .col-lg-push-2 {
+        left: 16.666666666666664%;
+    }
+    .einvoice .col-lg-push-3 {
+        left: 25%;
+    }
+    .einvoice .col-lg-push-4 {
+        left: 33.33333333333333%;
+    }
+    .einvoice .col-lg-push-5 {
+        left: 41.66666666666667%;
+    }
+    .einvoice .col-lg-push-6 {
+        left: 50%;
+    }
+    .einvoice .col-lg-push-7 {
+        left: 58.333333333333336%;
+    }
+    .einvoice .col-lg-push-8 {
+        left: 66.66666666666666%;
+    }
+    .einvoice .col-lg-push-9 {
+        left: 75%;
+    }
+    .einvoice .col-lg-push-10 {
+        left: 83.33333333333334%;
+    }
+    .einvoice .col-lg-push-11 {
+        left: 91.66666666666666%;
+    }
+    .einvoice .col-lg-pull-0 {
+        right: auto;
+    }
+    .einvoice .col-lg-pull-1 {
+        right: 8.333333333333332%;
+    }
+    .einvoice .col-lg-pull-2 {
+        right: 16.666666666666664%;
+    }
+    .einvoice .col-lg-pull-3 {
+        right: 25%;
+    }
+    .einvoice .col-lg-pull-4 {
+        right: 33.33333333333333%;
+    }
+    .einvoice .col-lg-pull-5 {
+        right: 41.66666666666667%;
+    }
+    .einvoice .col-lg-pull-6 {
+        right: 50%;
+    }
+    .einvoice .col-lg-pull-7 {
+        right: 58.333333333333336%;
+    }
+    .einvoice .col-lg-pull-8 {
+        right: 66.66666666666666%;
+    }
+    .einvoice .col-lg-pull-9 {
+        right: 75%;
+    }
+    .einvoice .col-lg-pull-10 {
+        right: 83.33333333333334%;
+    }
+    .einvoice .col-lg-pull-11 {
+        right: 91.66666666666666%;
+    }
+    .einvoice .col-lg-offset-0 {
+        margin-left: 0;
+    }
+    .einvoice .col-lg-offset-1 {
+        margin-left: 8.333333333333332%;
+    }
+    .einvoice .col-lg-offset-2 {
+        margin-left: 16.666666666666664%;
+    }
+    .einvoice .col-lg-offset-3 {
+        margin-left: 25%;
+    }
+    .einvoice .col-lg-offset-4 {
+        margin-left: 33.33333333333333%;
+    }
+    .einvoice .col-lg-offset-5 {
+        margin-left: 41.66666666666667%;
+    }
+    .einvoice .col-lg-offset-6 {
+        margin-left: 50%;
+    }
+    .einvoice .col-lg-offset-7 {
+        margin-left: 58.333333333333336%;
+    }
+    .einvoice .col-lg-offset-8 {
+        margin-left: 66.66666666666666%;
+    }
+    .einvoice .col-lg-offset-9 {
+        margin-left: 75%;
+    }
+    .einvoice .col-lg-offset-10 {
+        margin-left: 83.33333333333334%;
+    }
+    .einvoice .col-lg-offset-11 {
+        margin-left: 91.66666666666666%;
+    }
+}
+.einvoice table {
+    max-width: 100%;
+    background-color: transparent;
+}
+.einvoice th {
+    text-align: left;
+}
+.einvoice .table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.einvoice .table thead th, .einvoice .table tbody th, .einvoice .table tfoot th, .einvoice .table thead td, .einvoice .table tbody td, .einvoice .table tfoot td {
+    padding: 8px;
+    line-height: 1.428571429;
+    vertical-align: top;
+    border-top: 1px solid #dddddd;
+}
+.einvoice .table thead th {
+    vertical-align: bottom;
+    border-bottom: 2px solid #dddddd;
+}
+.einvoice .table caption th, .einvoice .table colgroup th, .einvoice .table thead:first-child th, .einvoice .table caption td, .einvoice .table colgroup td, .einvoice .table thead:first-child td {
+    border-top: 0;
+}
+.einvoice .table tbody tbody {
+    border-top: 2px solid #dddddd;
+}
+.einvoice .table .table {
+    background-color: #ffffff;
+}
+.einvoice .table-condensed thead th, .einvoice .table-condensed tbody th, .einvoice .table-condensed tfoot th, .einvoice .table-condensed thead td, .einvoice .table-condensed tbody td, .einvoice .table-condensed tfoot td {
+    padding: 5px;
+}
+.einvoice .table-bordered {
+    border: 1px solid #dddddd;
+}
+.einvoice .table-bordered > thead th, .einvoice .table-bordered > tbody th, .einvoice .table-bordered > tfoot th, .einvoice .table-bordered > thead td, .einvoice .table-bordered > tbody td, .einvoice .table-bordered > tfoot td {
+    border: 1px solid #dddddd;
+}
+.einvoice .table-bordered > thead > th, .einvoice .table-bordered > thead > td {
+    border-bottom-width: 2px;
+}
+.einvoice .table-striped > td, .einvoice .table-striped > th {
+    background-color: #f9f9f9;
+}
+.einvoice .table-hover > td, .einvoice .table-hover > th {
+    background-color: #f5f5f5;
+}
+.einvoice table col[class*="col-"] {
+    display: table-column;
+    float: none;
+}
+.einvoice table td[class*="col-"], .einvoice table th[class*="col-"] {
+    display: table-cell;
+    float: none;
+}
+.einvoice .table > thead td.active, .einvoice .table > tbody td.active, .einvoice .table > tfoot td.active, .einvoice .table > thead th.active, .einvoice .table > tbody th.active, .einvoice .table > tfoot th.active {
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+.einvoice .table-hover tr > td.success:hover, .einvoice .table-hover tr > th.success:hover {
+    background-color: #d0e9c6;
+    border-color: #c9e2b3;
+}
+.einvoice .table-hover tr.success:hover td {
+    background-color: #d0e9c6;
+    border-color: #c9e2b3;
+}
+.einvoice .table > thead td.danger, .einvoice .table > tbody td.danger, .einvoice .table > tfoot td.danger, .einvoice .table > thead th.danger, .einvoice .table > tbody th.danger, .einvoice .table > tfoot th.danger {
+    background-color: #f2dede;
+    border-color: #eed3d7;
+}
+.einvoice .table-hover tr > td.danger:hover, .einvoice .table-hover tr > th.danger:hover {
+    background-color: #ebcccc;
+    border-color: #e6c1c7;
+}
+.einvoice .table-hover tr.danger:hover td {
+    background-color: #ebcccc;
+    border-color: #e6c1c7;
+}
+.einvoice .table > thead td.warning, .einvoice .table > tbody td.warning, .einvoice .table > tfoot td.warning, .einvoice .table > thead th.warning, .einvoice .table > tbody th.warning, .einvoice .table > tfoot th.warning {
+    background-color: #fcf8e3;
+    border-color: #fbeed5;
+}
+.einvoice .table-hover tr > td.warning:hover, .einvoice .table-hover tr > th.warning:hover {
+    background-color: #faf2cc;
+    border-color: #f8e5be;
+}
+.einvoice .table-hover tr.warning:hover td {
+    background-color: #faf2cc;
+    border-color: #f8e5be;
+}
+@media (max-width: 768px) {
+    .einvoice .table-responsive {
+        width: 100%;
+        margin-bottom: 15px;
+        overflow-x: scroll;
+        /*overflow-y: hidden;*/
+        /**/
+        overflow-y: scroll;
+        max-height: 400px;
+        /**/
+        border: 1px solid #dddddd;
+    }
+    .einvoice .table-responsive > .table {
+        margin-bottom: 0;
+        background-color: #fff;
+    }
+    .einvoice .table-responsive > .table > thead th, .einvoice .table-responsive > .table > tbody th, .einvoice .table-responsive > .table > tfoot th, .einvoice .table-responsive > .table > thead td, .einvoice .table-responsive > .table > tbody td, .einvoice .table-responsive > .table > tfoot td {
+        white-space: nowrap;
+    }
+    .einvoice .table-responsive > .table-bordered {
+        border: 0;
+    }
+    .einvoice .table-responsive > .table-bordered > thead th:first-child, .einvoice .table-responsive > .table-bordered > tbody th:first-child, .einvoice .table-responsive > .table-bordered > tfoot th:first-child, .einvoice .table-responsive > .table-bordered > thead td:first-child, .einvoice .table-responsive > .table-bordered > tbody td:first-child, .einvoice .table-responsive > .table-bordered > tfoot td:first-child {
+        border-left: 0;
+    }
+    .einvoice .table-responsive > .table-bordered > thead th:last-child, .einvoice .table-responsive > .table-bordered > tbody th:last-child, .einvoice .table-responsive > .table-bordered > tfoot th:last-child, .einvoice .table-responsive > .table-bordered > thead td:last-child, .einvoice .table-responsive > .table-bordered > tbody td:last-child, .einvoice .table-responsive > .table-bordered > tfoot td:last-child {
+        border-right: 0;
+    }
+    .einvoice .table-responsive > .table-bordered > thead th, .einvoice .table-responsive > .table-bordered > tbody th, .einvoice .table-responsive > .table-bordered > tfoot th, .einvoice .table-responsive > .table-bordered > thead td, .einvoice .table-responsive > .table-bordered > tbody td, .einvoice .table-responsive > .table-bordered > tfoot td {
+        border-bottom: 0;
+    }
+}
+.einvoice fieldset {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+.einvoice legend {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 20px;
+    font-size: 21px;
+    line-height: inherit;
+    color: #333333;
+    border: 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+.einvoice label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.einvoice input[type="search"] {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.einvoice input[type="radio"], .einvoice input[type="checkbox"] {
+    margin: 4px 0 0;
+    margin-top: 1px \9;
+    /* IE8-9 */
+    line-height: normal;
+}
+.einvoice input[type="file"] {
+    display: block;
+}
+.einvoice select[multiple], .einvoice select[size] {
+    height: auto;
+}
+.einvoice select optgroup {
+    font-family: inherit;
+    font-size: inherit;
+    font-style: inherit;
+}
+.einvoice input[type="file"]:focus, .einvoice input[type="radio"]:focus, .einvoice input[type="checkbox"]:focus {
+    outline: thin dotted #333;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+.einvoice input[type="number"]::-webkit-outer-spin-button, .einvoice input[type="number"]::-webkit-inner-spin-button {
+    height: auto;
+}
+.einvoice .form-control {
+    display: block;
+    width: 100%;
+    height: 34px;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.428571429;
+    color: #555555;
+    vertical-align: middle;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+.einvoice .form-control:-moz-placeholder, .einvoice .form-control::-moz-placeholder, .einvoice .form-control:-ms-input-placeholder, .einvoice .form-control::-webkit-input-placeholder {
+    color: #999999;
+}
+.einvoice .form-control:focus {
+    border-color: #66afe9;
+    outline: 0;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+}
+.einvoice .form-control[disabled], .einvoice .form-control[readonly] {
+    cursor: not-allowed;
+    background-color: #eeeeee;
+}
+.einvoice fieldset[disabled] .form-control {
+    cursor: not-allowed;
+    background-color: #eeeeee;
+}
+.einvoice textarea.form-control {
+    height: auto;
+}
+.einvoice .form-group {
+    margin-bottom: 15px;
+}
+.einvoice .radio, .einvoice .checkbox {
+    display: block;
+    min-height: 20px;
+    padding-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    vertical-align: middle;
+}
+.einvoice .radio label, .einvoice .checkbox label {
+    display: inline;
+    margin-bottom: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+.einvoice .radio input[type="radio"], .einvoice .radio-inline input[type="radio"], .einvoice .checkbox input[type="checkbox"], .einvoice .checkbox-inline input[type="checkbox"] {
+    float: left;
+    margin-left: -20px;
+}
+.einvoice .radio .radio, .einvoice .checkbox .checkbox {
+    margin-top: -5px;
+}
+.einvoice .radio-inline, .einvoice .checkbox-inline {
+    display: inline-block;
+    padding-left: 20px;
+    margin-bottom: 0;
+    font-weight: normal;
+    vertical-align: middle;
+    cursor: pointer;
+}
+.einvoice .radio-inline .radio-inline, .einvoice .checkbox-inline .checkbox-inline {
+    margin-top: 0;
+    margin-left: 10px;
+}
+.einvoice input[type="radio"][disabled], .einvoice input[type="checkbox"][disabled] {
+    cursor: not-allowed;
+}
+.einvoice .radio[disabled], .einvoice .radio-inline[disabled], .einvoice .checkbox[disabled], .einvoice .checkbox-inline[disabled] {
+    cursor: not-allowed;
+}
+.einvoice fieldset[disabled] input[type="radio"], .einvoice fieldset[disabled] input[type="checkbox"] {
+    cursor: not-allowed;
+}
+.einvoice fieldset[disabled] .radio, .einvoice fieldset[disabled] .radio-inline, .einvoice fieldset[disabled] .checkbox, .einvoice fieldset[disabled] .checkbox-inline {
+    cursor: not-allowed;
+}
+.einvoice .input-sm {
+    height: 30px;
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.einvoice select.input-sm {
+    height: 30px;
+    line-height: 30px;
+}
+.einvoice textarea.input-sm {
+    height: auto;
+}
+.einvoice .input-lg {
+    height: 45px;
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.33;
+    border-radius: 6px;
+}
+.einvoice select.input-lg {
+    height: 45px;
+    line-height: 45px;
+}
+.einvoice textarea.input-lg {
+    height: auto;
+}
+.einvoice .has-warning .help-block, .einvoice .has-warning .control-label {
+    color: #c09853;
+}
+.einvoice .has-warning .form-control {
+    border-color: #c09853;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+.einvoice .has-warning .form-control:focus {
+    border-color: #a47e3c;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #dbc59e;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #dbc59e;
+}
+.einvoice .has-warning .input-group-addon {
+    color: #c09853;
+    background-color: #fcf8e3;
+    border-color: #c09853;
+}
+.einvoice .has-error .help-block, .einvoice .has-error .control-label {
+    color: #b94a48;
+}
+.einvoice .has-error .form-control {
+    border-color: #b94a48;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+.einvoice .has-error .form-control:focus {
+    border-color: #953b39;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #d59392;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #d59392;
+}
+.einvoice .has-error .input-group-addon {
+    color: #b94a48;
+    background-color: #f2dede;
+    border-color: #b94a48;
+}
+.einvoice .has-success .help-block, .einvoice .has-success .control-label {
+    color: #468847;
+}
+.einvoice .has-success .form-control {
+    border-color: #468847;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+.einvoice .has-success .form-control:focus {
+    border-color: #356635;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #7aba7b;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 6px #7aba7b;
+}
+.einvoice .has-success .input-group-addon {
+    color: #468847;
+    background-color: #dff0d8;
+    border-color: #468847;
+}
+.einvoice .form-control-static {
+    padding-top: 7px;
+    margin-bottom: 0;
+}
+.einvoice .help-block {
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: #737373;
+}
+@media (min-width: 768px) {
+    .einvoice .form-inline .form-group {
+        display: inline-block;
+        margin-bottom: 0;
+        vertical-align: middle;
+    }
+    .einvoice .form-inline .form-control {
+        display: inline-block;
+    }
+    .einvoice .form-inline .radio, .einvoice .form-inline .checkbox {
+        display: inline-block;
+        padding-left: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+    .einvoice .form-inline .radio input[type="radio"], .einvoice .form-inline .checkbox input[type="checkbox"] {
+        float: none;
+        margin-left: 0;
+    }
+}
+.einvoice .form-horizontal .control-label, .einvoice .form-horizontal .radio, .einvoice .form-horizontal .checkbox, .einvoice .form-horizontal .radio-inline, .einvoice .form-horizontal .checkbox-inline {
+    padding-top: 7px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.einvoice .form-horizontal .form-group {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+.einvoice .form-horizontal .form-group:before {
+    display: table;
+    content: " ";
+}
+.einvoice .form-horizontal .form-group:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .form-horizontal .form-group:before {
+    display: table;
+    content: " ";
+}
+.einvoice .form-horizontal .form-group:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+@media (min-width: 768px) {
+    .einvoice .form-horizontal .control-label {
+        text-align: right;
+    }
+}
+.einvoice .btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.428571429;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+}
+.einvoice .btn:focus {
+    outline: thin dotted #333;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+.einvoice .btn:hover, .einvoice .btn:focus {
+    color: #333333;
+    text-decoration: none;
+}
+.einvoice .btn:active, .einvoice .btn.active {
+    background-image: none;
+    outline: 0;
+    -webkit-box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+}
+.einvoice .btn.disabled, .einvoice .btn[disabled] {
+    pointer-events: none;
+    cursor: not-allowed;
+    opacity: 0.65;
+    filter: alpha(opacity=65);
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.einvoice fieldset[disabled] .btn {
+    pointer-events: none;
+    cursor: not-allowed;
+    opacity: 0.65;
+    filter: alpha(opacity=65);
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.einvoice .btn-default {
+    color: #333333;
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-default:hover, .einvoice .btn-default:focus, .einvoice .btn-default:active, .einvoice .btn-default.active {
+    color: #333333;
+    background-color: #ebebeb;
+    border-color: #adadad;
+}
+.einvoice .open .dropdown-toggle.btn-default {
+    color: #333333;
+    background-color: #ebebeb;
+    border-color: #adadad;
+}
+.einvoice .btn-default:active, .einvoice .btn-default.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-default {
+    background-image: none;
+}
+.einvoice .btn-default.disabled, .einvoice .btn-default[disabled] {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice fieldset[disabled] .btn-default {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-default.disabled:hover, .einvoice .btn-default[disabled]:hover {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice fieldset[disabled] .btn-default:hover {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-default.disabled:focus, .einvoice .btn-default[disabled]:focus {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice fieldset[disabled] .btn-default:focus {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-default.disabled:active, .einvoice .btn-default[disabled]:active {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice fieldset[disabled] .btn-default:active {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-default.disabled.active, .einvoice .btn-default[disabled].active {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice fieldset[disabled] .btn-default.active {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+.einvoice .btn-primary {
+    color: #ffffff;
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-primary:hover, .einvoice .btn-primary:focus, .einvoice .btn-primary:active, .einvoice .btn-primary.active {
+    color: #ffffff;
+    background-color: #3276b1;
+    border-color: #285e8e;
+}
+.einvoice .open .dropdown-toggle.btn-primary {
+    color: #ffffff;
+    background-color: #3276b1;
+    border-color: #285e8e;
+}
+.einvoice .btn-primary:active, .einvoice .btn-primary.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-primary {
+    background-image: none;
+}
+.einvoice .btn-primary.disabled, .einvoice .btn-primary[disabled] {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice fieldset[disabled] .btn-primary {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-primary.disabled:hover, .einvoice .btn-primary[disabled]:hover {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice fieldset[disabled] .btn-primary:hover {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-primary.disabled:focus, .einvoice .btn-primary[disabled]:focus {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice fieldset[disabled] .btn-primary:focus {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-primary.disabled:active, .einvoice .btn-primary[disabled]:active {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice fieldset[disabled] .btn-primary:active {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-primary.disabled.active, .einvoice .btn-primary[disabled].active {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice fieldset[disabled] .btn-primary.active {
+    background-color: #428bca;
+    border-color: #357ebd;
+}
+.einvoice .btn-warning {
+    color: #ffffff;
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-warning:hover, .einvoice .btn-warning:focus, .einvoice .btn-warning:active, .einvoice .btn-warning.active {
+    color: #ffffff;
+    background-color: #ed9c28;
+    border-color: #d58512;
+}
+.einvoice .open .dropdown-toggle.btn-warning {
+    color: #ffffff;
+    background-color: #ed9c28;
+    border-color: #d58512;
+}
+.einvoice .btn-warning:active, .einvoice .btn-warning.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-warning {
+    background-image: none;
+}
+.einvoice .btn-warning.disabled, .einvoice .btn-warning[disabled] {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice fieldset[disabled] .btn-warning {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-warning.disabled:hover, .einvoice .btn-warning[disabled]:hover {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice fieldset[disabled] .btn-warning:hover {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-warning.disabled:focus, .einvoice .btn-warning[disabled]:focus {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice fieldset[disabled] .btn-warning:focus {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-warning.disabled:active, .einvoice .btn-warning[disabled]:active {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice fieldset[disabled] .btn-warning:active {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-warning.disabled.active, .einvoice .btn-warning[disabled].active {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice fieldset[disabled] .btn-warning.active {
+    background-color: #f0ad4e;
+    border-color: #eea236;
+}
+.einvoice .btn-danger {
+    color: #ffffff;
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-danger:hover, .einvoice .btn-danger:focus, .einvoice .btn-danger:active, .einvoice .btn-danger.active {
+    color: #ffffff;
+    background-color: #d2322d;
+    border-color: #ac2925;
+}
+.einvoice .open .dropdown-toggle.btn-danger {
+    color: #ffffff;
+    background-color: #d2322d;
+    border-color: #ac2925;
+}
+.einvoice .btn-danger:active, .einvoice .btn-danger.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-danger {
+    background-image: none;
+}
+.einvoice .btn-danger.disabled, .einvoice .btn-danger[disabled] {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice fieldset[disabled] .btn-danger {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-danger.disabled:hover, .einvoice .btn-danger[disabled]:hover {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice fieldset[disabled] .btn-danger:hover {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-danger.disabled:focus, .einvoice .btn-danger[disabled]:focus {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice fieldset[disabled] .btn-danger:focus {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-danger.disabled:active, .einvoice .btn-danger[disabled]:active {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice fieldset[disabled] .btn-danger:active {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-danger.disabled.active, .einvoice .btn-danger[disabled].active {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice fieldset[disabled] .btn-danger.active {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+.einvoice .btn-success {
+    color: #ffffff;
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-success:hover, .einvoice .btn-success:focus, .einvoice .btn-success:active, .einvoice .btn-success.active {
+    color: #ffffff;
+    background-color: #47a447;
+    border-color: #398439;
+}
+.einvoice .open .dropdown-toggle.btn-success {
+    color: #ffffff;
+    background-color: #47a447;
+    border-color: #398439;
+}
+.einvoice .btn-success:active, .einvoice .btn-success.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-success {
+    background-image: none;
+}
+.einvoice .btn-success.disabled, .einvoice .btn-success[disabled] {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice fieldset[disabled] .btn-success {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-success.disabled:hover, .einvoice .btn-success[disabled]:hover {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice fieldset[disabled] .btn-success:hover {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-success.disabled:focus, .einvoice .btn-success[disabled]:focus {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice fieldset[disabled] .btn-success:focus {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-success.disabled:active, .einvoice .btn-success[disabled]:active {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice fieldset[disabled] .btn-success:active {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-success.disabled.active, .einvoice .btn-success[disabled].active {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice fieldset[disabled] .btn-success.active {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+.einvoice .btn-info {
+    color: #ffffff;
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-info:hover, .einvoice .btn-info:focus, .einvoice .btn-info:active, .einvoice .btn-info.active {
+    color: #ffffff;
+    background-color: #39b3d7;
+    border-color: #269abc;
+}
+.einvoice .open .dropdown-toggle.btn-info {
+    color: #ffffff;
+    background-color: #39b3d7;
+    border-color: #269abc;
+}
+.einvoice .btn-info:active, .einvoice .btn-info.active {
+    background-image: none;
+}
+.einvoice .open .dropdown-toggle.btn-info {
+    background-image: none;
+}
+.einvoice .btn-info.disabled, .einvoice .btn-info[disabled] {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice fieldset[disabled] .btn-info {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-info.disabled:hover, .einvoice .btn-info[disabled]:hover {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice fieldset[disabled] .btn-info:hover {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-info.disabled:focus, .einvoice .btn-info[disabled]:focus {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice fieldset[disabled] .btn-info:focus {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-info.disabled:active, .einvoice .btn-info[disabled]:active {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice fieldset[disabled] .btn-info:active {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-info.disabled.active, .einvoice .btn-info[disabled].active {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice fieldset[disabled] .btn-info.active {
+    background-color: #5bc0de;
+    border-color: #46b8da;
+}
+.einvoice .btn-link {
+    font-weight: normal;
+    color: #428bca;
+    cursor: pointer;
+    border-radius: 0;
+    background-color: transparent;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.einvoice .btn-link:active, .einvoice .btn-link[disabled] {
+    background-color: transparent;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.einvoice fieldset[disabled] .btn-link {
+    background-color: transparent;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.einvoice .btn-link {
+    border-color: transparent;
+}
+.einvoice .btn-link:hover, .einvoice .btn-link:focus, .einvoice .btn-link:active {
+    border-color: transparent;
+}
+.einvoice .btn-link:hover, .einvoice .btn-link:focus {
+    color: #2a6496;
+    text-decoration: underline;
+    background-color: transparent;
+}
+.einvoice .btn-link[disabled]:hover {
+    color: #999999;
+    text-decoration: none;
+}
+.einvoice fieldset[disabled] .btn-link:hover, .einvoice .btn-link[disabled]:focus, .einvoice fieldset[disabled] .btn-link:focus {
+    color: #999999;
+    text-decoration: none;
+}
+.einvoice .btn-lg {
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.33;
+    border-radius: 6px;
+}
+.einvoice .btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.einvoice .btn-xs {
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+    padding: 1px 5px;
+}
+.einvoice .btn-block {
+    display: block;
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+}
+.einvoice .btn-block + .btn-block {
+    margin-top: 5px;
+}
+.einvoice input[type="submit"].btn-block, .einvoice input[type="reset"].btn-block, .einvoice input[type="button"].btn-block {
+    width: 100%;
+}
+.einvoice .fade {
+    opacity: 0;
+    -webkit-transition: opacity 0.15s linear;
+    transition: opacity 0.15s linear;
+}
+.einvoice .fade.in {
+    opacity: 1;
+}
+.einvoice .collapse {
+    display: none;
+}
+.einvoice .collapse.in {
+    display: block;
+}
+.einvoice .collapsing {
+    position: relative;
+    height: 0;
+    overflow: hidden;
+    -webkit-transition: height 0.35s ease;
+    transition: height 0.35s ease;
+}
+.einvoice .glyphicon {
+    position: relative;
+    top: 1px;
+    display: inline-block;
+    font-family: 'Glyphicons Halflings';
+    -webkit-font-smoothing: antialiased;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+}
+.einvoice .glyphicon-asterisk:before {
+    content: "\2a";
+}
+.einvoice .glyphicon-plus:before {
+    content: "\2b";
+}
+.einvoice .glyphicon-euro:before {
+    content: "\20ac";
+}
+.einvoice .glyphicon-minus:before {
+    content: "\2212";
+}
+.einvoice .glyphicon-cloud:before {
+    content: "\2601";
+}
+.einvoice .glyphicon-envelope:before {
+    content: "\2709";
+}
+.einvoice .glyphicon-pencil:before {
+    content: "\270f";
+}
+.einvoice .glyphicon-glass:before {
+    content: "\e001";
+}
+.einvoice .glyphicon-music:before {
+    content: "\e002";
+}
+.einvoice .glyphicon-search:before {
+    content: "\e003";
+}
+.einvoice .glyphicon-heart:before {
+    content: "\e005";
+}
+.einvoice .glyphicon-star:before {
+    content: "\e006";
+}
+.einvoice .glyphicon-star-empty:before {
+    content: "\e007";
+}
+.einvoice .glyphicon-user:before {
+    content: "\e008";
+}
+.einvoice .glyphicon-film:before {
+    content: "\e009";
+}
+.einvoice .glyphicon-th-large:before {
+    content: "\e010";
+}
+.einvoice .glyphicon-th:before {
+    content: "\e011";
+}
+.einvoice .glyphicon-th-list:before {
+    content: "\e012";
+}
+.einvoice .glyphicon-ok:before {
+    content: "\e013";
+}
+.einvoice .glyphicon-remove:before {
+    content: "\e014";
+}
+.einvoice .glyphicon-zoom-in:before {
+    content: "\e015";
+}
+.einvoice .glyphicon-zoom-out:before {
+    content: "\e016";
+}
+.einvoice .glyphicon-off:before {
+    content: "\e017";
+}
+.einvoice .glyphicon-signal:before {
+    content: "\e018";
+}
+.einvoice .glyphicon-cog:before {
+    content: "\e019";
+}
+.einvoice .glyphicon-trash:before {
+    content: "\e020";
+}
+.einvoice .glyphicon-home:before {
+    content: "\e021";
+}
+.einvoice .glyphicon-file:before {
+    content: "\e022";
+}
+.einvoice .glyphicon-time:before {
+    content: "\e023";
+}
+.einvoice .glyphicon-road:before {
+    content: "\e024";
+}
+.einvoice .glyphicon-download-alt:before {
+    content: "\e025";
+}
+.einvoice .glyphicon-download:before {
+    content: "\e026";
+}
+.einvoice .glyphicon-upload:before {
+    content: "\e027";
+}
+.einvoice .glyphicon-inbox:before {
+    content: "\e028";
+}
+.einvoice .glyphicon-play-circle:before {
+    content: "\e029";
+}
+.einvoice .glyphicon-repeat:before {
+    content: "\e030";
+}
+.einvoice .glyphicon-refresh:before {
+    content: "\e031";
+}
+.einvoice .glyphicon-list-alt:before {
+    content: "\e032";
+}
+.einvoice .glyphicon-flag:before {
+    content: "\e034";
+}
+.einvoice .glyphicon-headphones:before {
+    content: "\e035";
+}
+.einvoice .glyphicon-volume-off:before {
+    content: "\e036";
+}
+.einvoice .glyphicon-volume-down:before {
+    content: "\e037";
+}
+.einvoice .glyphicon-volume-up:before {
+    content: "\e038";
+}
+.einvoice .glyphicon-qrcode:before {
+    content: "\e039";
+}
+.einvoice .glyphicon-barcode:before {
+    content: "\e040";
+}
+.einvoice .glyphicon-tag:before {
+    content: "\e041";
+}
+.einvoice .glyphicon-tags:before {
+    content: "\e042";
+}
+.einvoice .glyphicon-book:before {
+    content: "\e043";
+}
+.einvoice .glyphicon-print:before {
+    content: "\e045";
+}
+.einvoice .glyphicon-font:before {
+    content: "\e047";
+}
+.einvoice .glyphicon-bold:before {
+    content: "\e048";
+}
+.einvoice .glyphicon-italic:before {
+    content: "\e049";
+}
+.einvoice .glyphicon-text-height:before {
+    content: "\e050";
+}
+.einvoice .glyphicon-text-width:before {
+    content: "\e051";
+}
+.einvoice .glyphicon-align-left:before {
+    content: "\e052";
+}
+.einvoice .glyphicon-align-center:before {
+    content: "\e053";
+}
+.einvoice .glyphicon-align-right:before {
+    content: "\e054";
+}
+.einvoice .glyphicon-align-justify:before {
+    content: "\e055";
+}
+.einvoice .glyphicon-list:before {
+    content: "\e056";
+}
+.einvoice .glyphicon-indent-left:before {
+    content: "\e057";
+}
+.einvoice .glyphicon-indent-right:before {
+    content: "\e058";
+}
+.einvoice .glyphicon-facetime-video:before {
+    content: "\e059";
+}
+.einvoice .glyphicon-picture:before {
+    content: "\e060";
+}
+.einvoice .glyphicon-map-marker:before {
+    content: "\e062";
+}
+.einvoice .glyphicon-adjust:before {
+    content: "\e063";
+}
+.einvoice .glyphicon-tint:before {
+    content: "\e064";
+}
+.einvoice .glyphicon-edit:before {
+    content: "\e065";
+}
+.einvoice .glyphicon-share:before {
+    content: "\e066";
+}
+.einvoice .glyphicon-check:before {
+    content: "\e067";
+}
+.einvoice .glyphicon-move:before {
+    content: "\e068";
+}
+.einvoice .glyphicon-step-backward:before {
+    content: "\e069";
+}
+.einvoice .glyphicon-fast-backward:before {
+    content: "\e070";
+}
+.einvoice .glyphicon-backward:before {
+    content: "\e071";
+}
+.einvoice .glyphicon-play:before {
+    content: "\e072";
+}
+.einvoice .glyphicon-pause:before {
+    content: "\e073";
+}
+.einvoice .glyphicon-stop:before {
+    content: "\e074";
+}
+.einvoice .glyphicon-forward:before {
+    content: "\e075";
+}
+.einvoice .glyphicon-fast-forward:before {
+    content: "\e076";
+}
+.einvoice .glyphicon-step-forward:before {
+    content: "\e077";
+}
+.einvoice .glyphicon-eject:before {
+    content: "\e078";
+}
+.einvoice .glyphicon-chevron-left:before {
+    content: "\e079";
+}
+.einvoice .glyphicon-chevron-right:before {
+    content: "\e080";
+}
+.einvoice .glyphicon-plus-sign:before {
+    content: "\e081";
+}
+.einvoice .glyphicon-minus-sign:before {
+    content: "\e082";
+}
+.einvoice .glyphicon-remove-sign:before {
+    content: "\e083";
+}
+.einvoice .glyphicon-ok-sign:before {
+    content: "\e084";
+}
+.einvoice .glyphicon-question-sign:before {
+    content: "\e085";
+}
+.einvoice .glyphicon-info-sign:before {
+    content: "\e086";
+}
+.einvoice .glyphicon-screenshot:before {
+    content: "\e087";
+}
+.einvoice .glyphicon-remove-circle:before {
+    content: "\e088";
+}
+.einvoice .glyphicon-ok-circle:before {
+    content: "\e089";
+}
+.einvoice .glyphicon-ban-circle:before {
+    content: "\e090";
+}
+.einvoice .glyphicon-arrow-left:before {
+    content: "\e091";
+}
+.einvoice .glyphicon-arrow-right:before {
+    content: "\e092";
+}
+.einvoice .glyphicon-arrow-up:before {
+    content: "\e093";
+}
+.einvoice .glyphicon-arrow-down:before {
+    content: "\e094";
+}
+.einvoice .glyphicon-share-alt:before {
+    content: "\e095";
+}
+.einvoice .glyphicon-resize-full:before {
+    content: "\e096";
+}
+.einvoice .glyphicon-resize-small:before {
+    content: "\e097";
+}
+.einvoice .glyphicon-exclamation-sign:before {
+    content: "\e101";
+}
+.einvoice .glyphicon-gift:before {
+    content: "\e102";
+}
+.einvoice .glyphicon-leaf:before {
+    content: "\e103";
+}
+.einvoice .glyphicon-eye-open:before {
+    content: "\e105";
+}
+.einvoice .glyphicon-eye-close:before {
+    content: "\e106";
+}
+.einvoice .glyphicon-warning-sign:before {
+    content: "\e107";
+}
+.einvoice .glyphicon-plane:before {
+    content: "\e108";
+}
+.einvoice .glyphicon-random:before {
+    content: "\e110";
+}
+.einvoice .glyphicon-comment:before {
+    content: "\e111";
+}
+.einvoice .glyphicon-magnet:before {
+    content: "\e112";
+}
+.einvoice .glyphicon-chevron-up:before {
+    content: "\e113";
+}
+.einvoice .glyphicon-chevron-down:before {
+    content: "\e114";
+}
+.einvoice .glyphicon-retweet:before {
+    content: "\e115";
+}
+.einvoice .glyphicon-shopping-cart:before {
+    content: "\e116";
+}
+.einvoice .glyphicon-folder-close:before {
+    content: "\e117";
+}
+.einvoice .glyphicon-folder-open:before {
+    content: "\e118";
+}
+.einvoice .glyphicon-resize-vertical:before {
+    content: "\e119";
+}
+.einvoice .glyphicon-resize-horizontal:before {
+    content: "\e120";
+}
+.einvoice .glyphicon-hdd:before {
+    content: "\e121";
+}
+.einvoice .glyphicon-bullhorn:before {
+    content: "\e122";
+}
+.einvoice .glyphicon-certificate:before {
+    content: "\e124";
+}
+.einvoice .glyphicon-thumbs-up:before {
+    content: "\e125";
+}
+.einvoice .glyphicon-thumbs-down:before {
+    content: "\e126";
+}
+.einvoice .glyphicon-hand-right:before {
+    content: "\e127";
+}
+.einvoice .glyphicon-hand-left:before {
+    content: "\e128";
+}
+.einvoice .glyphicon-hand-up:before {
+    content: "\e129";
+}
+.einvoice .glyphicon-hand-down:before {
+    content: "\e130";
+}
+.einvoice .glyphicon-circle-arrow-right:before {
+    content: "\e131";
+}
+.einvoice .glyphicon-circle-arrow-left:before {
+    content: "\e132";
+}
+.einvoice .glyphicon-circle-arrow-up:before {
+    content: "\e133";
+}
+.einvoice .glyphicon-circle-arrow-down:before {
+    content: "\e134";
+}
+.einvoice .glyphicon-globe:before {
+    content: "\e135";
+}
+.einvoice .glyphicon-tasks:before {
+    content: "\e137";
+}
+.einvoice .glyphicon-filter:before {
+    content: "\e138";
+}
+.einvoice .glyphicon-fullscreen:before {
+    content: "\e140";
+}
+.einvoice .glyphicon-dashboard:before {
+    content: "\e141";
+}
+.einvoice .glyphicon-heart-empty:before {
+    content: "\e143";
+}
+.einvoice .glyphicon-link:before {
+    content: "\e144";
+}
+.einvoice .glyphicon-phone:before {
+    content: "\e145";
+}
+.einvoice .glyphicon-usd:before {
+    content: "\e148";
+}
+.einvoice .glyphicon-gbp:before {
+    content: "\e149";
+}
+.einvoice .glyphicon-sort:before {
+    content: "\e150";
+}
+.einvoice .glyphicon-sort-by-alphabet:before {
+    content: "\e151";
+}
+.einvoice .glyphicon-sort-by-alphabet-alt:before {
+    content: "\e152";
+}
+.einvoice .glyphicon-sort-by-order:before {
+    content: "\e153";
+}
+.einvoice .glyphicon-sort-by-order-alt:before {
+    content: "\e154";
+}
+.einvoice .glyphicon-sort-by-attributes:before {
+    content: "\e155";
+}
+.einvoice .glyphicon-sort-by-attributes-alt:before {
+    content: "\e156";
+}
+.einvoice .glyphicon-unchecked:before {
+    content: "\e157";
+}
+.einvoice .glyphicon-expand:before {
+    content: "\e158";
+}
+.einvoice .glyphicon-collapse-down:before {
+    content: "\e159";
+}
+.einvoice .glyphicon-collapse-up:before {
+    content: "\e160";
+}
+.einvoice .glyphicon-log-in:before {
+    content: "\e161";
+}
+.einvoice .glyphicon-flash:before {
+    content: "\e162";
+}
+.einvoice .glyphicon-log-out:before {
+    content: "\e163";
+}
+.einvoice .glyphicon-new-window:before {
+    content: "\e164";
+}
+.einvoice .glyphicon-record:before {
+    content: "\e165";
+}
+.einvoice .glyphicon-save:before {
+    content: "\e166";
+}
+.einvoice .glyphicon-open:before {
+    content: "\e167";
+}
+.einvoice .glyphicon-saved:before {
+    content: "\e168";
+}
+.einvoice .glyphicon-import:before {
+    content: "\e169";
+}
+.einvoice .glyphicon-export:before {
+    content: "\e170";
+}
+.einvoice .glyphicon-send:before {
+    content: "\e171";
+}
+.einvoice .glyphicon-floppy-disk:before {
+    content: "\e172";
+}
+.einvoice .glyphicon-floppy-saved:before {
+    content: "\e173";
+}
+.einvoice .glyphicon-floppy-remove:before {
+    content: "\e174";
+}
+.einvoice .glyphicon-floppy-save:before {
+    content: "\e175";
+}
+.einvoice .glyphicon-floppy-open:before {
+    content: "\e176";
+}
+.einvoice .glyphicon-credit-card:before {
+    content: "\e177";
+}
+.einvoice .glyphicon-transfer:before {
+    content: "\e178";
+}
+.einvoice .glyphicon-cutlery:before {
+    content: "\e179";
+}
+.einvoice .glyphicon-header:before {
+    content: "\e180";
+}
+.einvoice .glyphicon-compressed:before {
+    content: "\e181";
+}
+.einvoice .glyphicon-earphone:before {
+    content: "\e182";
+}
+.einvoice .glyphicon-phone-alt:before {
+    content: "\e183";
+}
+.einvoice .glyphicon-tower:before {
+    content: "\e184";
+}
+.einvoice .glyphicon-stats:before {
+    content: "\e185";
+}
+.einvoice .glyphicon-sd-video:before {
+    content: "\e186";
+}
+.einvoice .glyphicon-hd-video:before {
+    content: "\e187";
+}
+.einvoice .glyphicon-subtitles:before {
+    content: "\e188";
+}
+.einvoice .glyphicon-sound-stereo:before {
+    content: "\e189";
+}
+.einvoice .glyphicon-sound-dolby:before {
+    content: "\e190";
+}
+.einvoice .glyphicon-sound-5-1:before {
+    content: "\e191";
+}
+.einvoice .glyphicon-sound-6-1:before {
+    content: "\e192";
+}
+.einvoice .glyphicon-sound-7-1:before {
+    content: "\e193";
+}
+.einvoice .glyphicon-copyright-mark:before {
+    content: "\e194";
+}
+.einvoice .glyphicon-registration-mark:before {
+    content: "\e195";
+}
+.einvoice .glyphicon-cloud-download:before {
+    content: "\e197";
+}
+.einvoice .glyphicon-cloud-upload:before {
+    content: "\e198";
+}
+.einvoice .glyphicon-tree-conifer:before {
+    content: "\e199";
+}
+.einvoice .glyphicon-tree-deciduous:before {
+    content: "\e200";
+}
+.einvoice .glyphicon-briefcase:before {
+    content: "\1f4bc";
+}
+.einvoice .glyphicon-calendar:before {
+    content: "\1f4c5";
+}
+.einvoice .glyphicon-pushpin:before {
+    content: "\1f4cc";
+}
+.einvoice .glyphicon-paperclip:before {
+    content: "\1f4ce";
+}
+.einvoice .glyphicon-camera:before {
+    content: "\1f4f7";
+}
+.einvoice .glyphicon-lock:before {
+    content: "\1f512";
+}
+.einvoice .glyphicon-bell:before {
+    content: "\1f514";
+}
+.einvoice .glyphicon-bookmark:before {
+    content: "\1f516";
+}
+.einvoice .glyphicon-fire:before {
+    content: "\1f525";
+}
+.einvoice .glyphicon-wrench:before {
+    content: "\1f527";
+}
+.einvoice .caret {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 2px;
+    vertical-align: middle;
+    border-top: 4px solid #000000;
+    border-right: 4px solid transparent;
+    border-bottom: 0 dotted;
+    border-left: 4px solid transparent;
+    content: "";
+}
+.einvoice .dropdown {
+    position: relative;
+}
+.einvoice .dropdown-toggle:focus {
+    outline: 0;
+}
+.einvoice .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    display: none;
+    float: left;
+    min-width: 160px;
+    padding: 5px 0;
+    margin: 2px 0 0;
+    font-size: 14px;
+    list-style: none;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    -webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+    background-clip: padding-box;
+}
+.einvoice .dropdown-menu.pull-right {
+    right: 0;
+    left: auto;
+}
+.einvoice .dropdown-menu .divider {
+    height: 1px;
+    margin: 9px 0;
+    overflow: hidden;
+    background-color: #e5e5e5;
+}
+.einvoice .dropdown-menu > li a {
+    display: block;
+    padding: 3px 20px;
+    clear: both;
+    font-weight: normal;
+    line-height: 1.428571429;
+    color: #333333;
+    white-space: nowrap;
+}
+.einvoice .dropdown-menu > li a:hover, .einvoice .dropdown-menu > li a:focus {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #428bca;
+}
+.einvoice .dropdown-menu > .active a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #428bca;
+    outline: 0;
+}
+.einvoice .dropdown-menu > .active a:hover, .einvoice .dropdown-menu > .active a:focus {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #428bca;
+    outline: 0;
+}
+.einvoice .dropdown-menu > .disabled a {
+    color: #999999;
+}
+.einvoice .dropdown-menu > .disabled a:hover, .einvoice .dropdown-menu > .disabled a:focus {
+    color: #999999;
+}
+.einvoice .dropdown-menu > .disabled a:hover, .einvoice .dropdown-menu > .disabled a:focus {
+    text-decoration: none;
+    cursor: not-allowed;
+    background-color: transparent;
+    background-image: none;
+    filter: progid:DXImageTransform.Microsoft.gradient(enabled=false);
+}
+.einvoice .open > .dropdown-menu {
+    display: block;
+}
+.einvoice .open > a {
+    outline: 0;
+}
+.einvoice .dropdown-header {
+    display: block;
+    padding: 3px 20px;
+    font-size: 12px;
+    line-height: 1.428571429;
+    color: #999999;
+}
+.einvoice .dropdown-backdrop {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 990;
+}
+.einvoice .pull-right .dropdown-menu {
+    right: 0;
+    left: auto;
+}
+.einvoice .dropup .caret, .einvoice .navbar-fixed-bottom .caret {
+    border-top: 0 dotted;
+    border-bottom: 4px solid #000000;
+    content: "";
+}
+.einvoice .dropup .dropdown-menu, .einvoice .navbar-fixed-bottom .dropdown-menu {
+    top: auto;
+    bottom: 100%;
+    margin-bottom: 1px;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-right .dropdown-menu {
+        right: 0;
+        left: auto;
+    }
+}
+.einvoice .btn-default .caret {
+    border-top-color: #333333;
+}
+.einvoice .btn-primary .caret, .einvoice .btn-success .caret, .einvoice .btn-warning .caret, .einvoice .btn-danger .caret, .einvoice .btn-info .caret {
+    border-top-color: #fff;
+}
+.einvoice .dropup .btn-default .caret {
+    border-bottom-color: #333333;
+}
+.einvoice .dropup .btn-primary .caret, .einvoice .dropup .btn-success .caret, .einvoice .dropup .btn-warning .caret, .einvoice .dropup .btn-danger .caret, .einvoice .dropup .btn-info .caret {
+    border-bottom-color: #fff;
+}
+.einvoice .btn-group, .einvoice .btn-group-vertical {
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+}
+.einvoice .btn-group .btn, .einvoice .btn-group-vertical .btn {
+    position: relative;
+    float: left;
+}
+.einvoice .btn-group .btn:hover, .einvoice .btn-group-vertical .btn:hover, .einvoice .btn-group .btn:focus, .einvoice .btn-group-vertical .btn:focus, .einvoice .btn-group .btn:active, .einvoice .btn-group-vertical .btn:active, .einvoice .btn-group .btn.active, .einvoice .btn-group-vertical .btn.active {
+    z-index: 2;
+}
+.einvoice .btn-group .btn:focus, .einvoice .btn-group-vertical .btn:focus {
+    outline: none;
+}
+.einvoice .btn-group .btn + .btn, .einvoice .btn-group .btn + .btn-group {
+    margin-left: -1px;
+}
+.einvoice .btn-group .btn-group + .btn, .einvoice .btn-group .btn-group + .btn-group {
+    margin-left: -1px;
+}
+.einvoice .btn-toolbar:before {
+    display: table;
+    content: " ";
+}
+.einvoice .btn-toolbar:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .btn-toolbar:before {
+    display: table;
+    content: " ";
+}
+.einvoice .btn-toolbar:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .btn-toolbar .btn-group {
+    float: left;
+}
+.einvoice .btn-toolbar > .btn .btn, .einvoice .btn-toolbar > .btn-group .btn, .einvoice .btn-toolbar > .btn .btn-group, .einvoice .btn-toolbar > .btn-group .btn-group {
+    margin-left: 5px;
+}
+.einvoice .btn-group > .btn:not(:first-child):not(:last-child):not(.dropdown-toggle) {
+    border-radius: 0;
+}
+.einvoice .btn-group > .btn:first-child {
+    margin-left: 0;
+}
+.einvoice .btn-group > .btn:first-child:not(:last-child):not(.dropdown-toggle) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.einvoice .btn-group > .btn:last-child:not(:first-child) {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .btn-group > .dropdown-toggle:not(:first-child) {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .btn-group > .btn-group {
+    float: left;
+}
+.einvoice .btn-group > .btn-group:not(:first-child):not(:last-child) .btn {
+    border-radius: 0;
+}
+.einvoice .btn-group > .btn-group:first-child > .btn:last-child, .einvoice .btn-group > .btn-group:first-child > .dropdown-toggle {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.einvoice .btn-group > .btn-group:last-child .btn:first-child {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .btn-group .dropdown-toggle:active, .einvoice .btn-group.open .dropdown-toggle {
+    outline: 0;
+}
+.einvoice .btn-group-xs .btn {
+    padding: 5px 10px;
+    padding: 1px 5px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.einvoice .btn-group-sm .btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.einvoice .btn-group-lg .btn {
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.33;
+    border-radius: 6px;
+}
+.einvoice .btn-group > .btn .dropdown-toggle {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+.einvoice .btn-group > .btn-lg .dropdown-toggle {
+    padding-right: 12px;
+    padding-left: 12px;
+}
+.einvoice .btn-group.open .dropdown-toggle {
+    -webkit-box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+}
+.einvoice .btn .caret {
+    margin-left: 0;
+}
+.einvoice .btn-lg .caret {
+    border-width: 5px 5px 0;
+    border-bottom-width: 0;
+}
+.einvoice .dropup .caret {
+    border-width: 0 5px 5px;
+}
+.einvoice .btn-group-vertical > .btn {
+    display: block;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+}
+.einvoice .btn-group-vertical > .btn-group {
+    display: block;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+}
+.einvoice .btn-group-vertical > .btn-group:before {
+    display: table;
+    content: " ";
+}
+.einvoice .btn-group-vertical > .btn-group:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .btn-group-vertical > .btn-group:before {
+    display: table;
+    content: " ";
+}
+.einvoice .btn-group-vertical > .btn-group:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .btn-group-vertical > .btn-group > .btn {
+    float: none;
+}
+.einvoice .btn-group-vertical > .btn + .btn, .einvoice .btn-group-vertical > .btn + .btn-group {
+    margin-top: -1px;
+    margin-left: 0;
+}
+.einvoice .btn-group-vertical > .btn-group + .btn, .einvoice .btn-group-vertical > .btn-group + .btn-group {
+    margin-top: -1px;
+    margin-left: 0;
+}
+.einvoice .btn-group-vertical > .btn:not(:first-child):not(:last-child) {
+    border-radius: 0;
+}
+.einvoice .btn-group-vertical > .btn:first-child:not(:last-child) {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.einvoice .btn-group-vertical > .btn:last-child:not(:first-child) {
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 0;
+}
+.einvoice .btn-group-vertical > .btn-group:not(:first-child):not(:last-child) .btn {
+    border-radius: 0;
+}
+.einvoice .btn-group-vertical > .btn-group:first-child > .btn:last-child, .einvoice .btn-group-vertical > .btn-group:first-child > .dropdown-toggle {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.einvoice .btn-group-vertical > .btn-group:last-child .btn:first-child {
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .btn-group-justified {
+    display: table;
+    width: 100%;
+    border-collapse: separate;
+    table-layout: fixed;
+}
+.einvoice .btn-group-justified .btn {
+    display: table-cell;
+    float: none;
+    width: 1%;
+}
+.einvoice [data-toggle="buttons"] input[type="radio"], .einvoice [data-toggle="buttons"] input[type="checkbox"] {
+    display: none;
+}
+.einvoice .input-group {
+    position: relative;
+    display: table;
+    border-collapse: separate;
+}
+.einvoice .input-group.col {
+    float: none;
+    padding-right: 0;
+    padding-left: 0;
+}
+.einvoice .input-group .form-control {
+    width: 100%;
+    margin-bottom: 0;
+}
+.einvoice .input-group-lg > .form-control, .einvoice .input-group-lg > .input-group-addon, .einvoice .input-group-lg > .input-group-btn .btn {
+    height: 45px;
+    padding: 10px 16px;
+    /*font-size: 18px;*/
+    font-size: 15px;
+    line-height: 1.33;
+    border-radius: 6px;
+}
+.einvoice select.input-group-lg > .form-control, .einvoice select.input-group-lg > .input-group-addon, .einvoice select.input-group-lg > .input-group-btn .btn {
+    height: 45px;
+    line-height: 45px;
+}
+.einvoice textarea.input-group-lg > .form-control, .einvoice textarea.input-group-lg > .input-group-addon, .einvoice textarea.input-group-lg > .input-group-btn .btn {
+    height: auto;
+}
+.einvoice .input-group-sm > .form-control, .einvoice .input-group-sm > .input-group-addon, .einvoice .input-group-sm > .input-group-btn .btn {
+    height: 30px;
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.einvoice select.input-group-sm > .form-control, .einvoice select.input-group-sm > .input-group-addon, .einvoice select.input-group-sm > .input-group-btn .btn {
+    height: 30px;
+    line-height: 30px;
+}
+.einvoice textarea.input-group-sm > .form-control, .einvoice textarea.input-group-sm > .input-group-addon, .einvoice textarea.input-group-sm > .input-group-btn .btn {
+    height: auto;
+}
+.einvoice .input-group-addon, .einvoice .input-group-btn, .einvoice .input-group .form-control {
+    display: table-cell;
+}
+.einvoice .input-group-addon:not(:first-child):not(:last-child), .einvoice .input-group-btn:not(:first-child):not(:last-child), .einvoice .input-group .form-control:not(:first-child):not(:last-child) {
+    border-radius: 0;
+}
+.einvoice .input-group-addon, .einvoice .input-group-btn {
+    width: 1%;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+.einvoice .input-group-addon {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1;
+    text-align: center;
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+.einvoice .input-group-addon.input-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+.einvoice .input-group-addon.input-lg {
+    padding: 10px 16px;
+    font-size: 18px;
+    border-radius: 6px;
+}
+.einvoice .input-group-addon input[type="radio"], .einvoice .input-group-addon input[type="checkbox"] {
+    margin-top: 0;
+}
+.einvoice .input-group .form-control:first-child, .einvoice .input-group-addon:first-child {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.einvoice .input-group-btn:first-child > .btn, .einvoice .input-group-btn:first-child > .dropdown-toggle {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.einvoice .input-group-btn:last-child .btn:not(:last-child):not(.dropdown-toggle) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.einvoice .input-group-addon:first-child {
+    border-right: 0;
+}
+.einvoice .input-group .form-control:last-child, .einvoice .input-group-addon:last-child {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .input-group-btn:last-child > .btn, .einvoice .input-group-btn:last-child > .dropdown-toggle {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .input-group-btn:first-child .btn:not(:first-child) {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .input-group-addon:last-child {
+    border-left: 0;
+}
+.einvoice .input-group-btn {
+    position: relative;
+    white-space: nowrap;
+}
+.einvoice .input-group-btn > .btn {
+    position: relative;
+}
+.einvoice .input-group-btn > .btn + .btn {
+    margin-left: -4px;
+}
+.einvoice .input-group-btn > .btn:hover, .einvoice .input-group-btn > .btn:active {
+    z-index: 2;
+}
+.einvoice .nav {
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+.einvoice .nav:before {
+    display: table;
+    content: " ";
+}
+.einvoice .nav:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .nav:before {
+    display: table;
+    content: " ";
+}
+.einvoice .nav:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .nav > li {
+    position: relative;
+    display: block;
+}
+.einvoice .nav > li > a {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+}
+.einvoice .nav > li > a:hover, .einvoice .nav > li > a:focus {
+    text-decoration: none;
+    background-color: #eeeeee;
+}
+.einvoice .nav > li.disabled a {
+    color: #999999;
+}
+.einvoice .nav > li.disabled a:hover, .einvoice .nav > li.disabled a:focus {
+    color: #999999;
+    text-decoration: none;
+    cursor: not-allowed;
+    background-color: transparent;
+}
+.einvoice .nav .open a {
+    background-color: #eeeeee;
+    border-color: #428bca;
+}
+.einvoice .nav .open .dropdown-menu a {
+    background-color: #FFFFFF;
+}
+.einvoice .nav .open a:hover, .einvoice .nav .open a:focus {
+    background-color: #eeeeee;
+    border-color: #428bca;
+}
+.einvoice .nav .nav-divider {
+    height: 1px;
+    margin: 9px 0;
+    overflow: hidden;
+    background-color: #e5e5e5;
+}
+.einvoice .nav > img {
+    max-width: none;
+}
+.einvoice .nav-tabs {
+    border-bottom: 1px solid #dddddd;
+}
+.einvoice .nav-tabs > li {
+    float: left;
+    margin-bottom: -1px;
+}
+.einvoice .nav-tabs > li > a {
+    margin-right: 2px;
+    line-height: 1.428571429;
+    border: 1px solid transparent;
+    border-radius: 4px 4px 0 0;
+}
+.einvoice .nav-tabs > li > a:hover {
+    border-color: #eeeeee #eeeeee #dddddd;
+}
+.einvoice .nav-tabs > li.active a {
+    color: #555555;
+    cursor: default;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-bottom-color: transparent;
+}
+/*.einvoice .nav-tabs > li.active .dropdown-menu a,
+{
+    border: none !important;
+    border-style: hidden !important;
+}*/
+.einvoice .nav-tabs .dropdown-menu li a {
+    background-color: #ffffff !important;
+    border: none !important;
+    border-style: hidden !important;
+    /*border: 1px solid #dddddd;*/
+}
+.einvoice .nav-tabs .dropdown-menu li.active a {
+    border: 1px solid #dddddd !important;
+    background-color: #eeeeee !important;
+}
+.einvoice .nav-tabs > li.active a:hover, .einvoice .nav-tabs > li.active a:focus {
+    color: #555555;
+    cursor: default;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-bottom-color: transparent;
+}
+.einvoice .nav-tabs.nav-justified {
+    width: 100%;
+    border-bottom: 0;
+}
+.einvoice .nav-tabs.nav-justified > li {
+    float: none;
+}
+.einvoice .nav-tabs.nav-justified > li > a {
+    text-align: center;
+    margin-right: 0;
+    border-bottom: 1px solid #dddddd;
+}
+.einvoice .nav-tabs.nav-justified > .active a {
+    border-bottom-color: #ffffff;
+}
+@media (min-width: 768px) {
+    .einvoice .nav-tabs.nav-justified li {
+        display: table-cell;
+        width: 1%;
+    }
+}
+.einvoice .nav-pills li {
+    float: left;
+}
+.einvoice .nav-pills li > a {
+    border-radius: 5px;
+}
+.einvoice .nav-pills li + li {
+    margin-left: 2px;
+}
+.einvoice .nav-pills li.active a {
+    color: #ffffff;
+    background-color: #428bca;
+}
+.einvoice .nav-pills li.active a:hover, .einvoice .nav-pills li.active a:focus {
+    color: #ffffff;
+    background-color: #428bca;
+}
+.einvoice .nav-stacked li {
+    float: none;
+}
+.einvoice .nav-stacked li + li {
+    margin-top: 2px;
+    margin-left: 0;
+}
+.einvoice .nav-justified {
+    width: 100%;
+}
+.einvoice .nav-justified > li {
+    float: none;
+}
+.einvoice .nav-justified > li > a {
+    text-align: center;
+}
+@media (min-width: 768px) {
+    .einvoice .nav-justified li {
+        display: table-cell;
+        width: 1%;
+    }
+}
+.einvoice .nav-tabs-justified {
+    border-bottom: 0;
+}
+.einvoice .nav-tabs-justified > li a {
+    margin-right: 0;
+    border-bottom: 1px solid #dddddd;
+}
+.einvoice .nav-tabs-justified > .active a {
+    border-bottom-color: #ffffff;
+}
+.einvoice .tabbable:before {
+    display: table;
+    content: " ";
+}
+.einvoice .tabbable:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .tabbable:before {
+    display: table;
+    content: " ";
+}
+.einvoice .tabbable:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .tab-content .tab-pane, .einvoice .pill-content .pill-pane {
+    display: none;
+}
+.einvoice .tab-content .active, .einvoice .pill-content .active {
+    display: block;
+}
+.einvoice .nav .caret {
+    border-top-color: #428bca;
+    border-bottom-color: #428bca;
+}
+.einvoice .nav a:hover .caret {
+    border-top-color: #2a6496;
+    border-bottom-color: #2a6496;
+}
+.einvoice .nav-tabs .dropdown-menu {
+    margin-top: -1px;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .navbar {
+    position: relative;
+    z-index: 1000;
+    min-height: 50px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+}
+.einvoice .navbar:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .navbar:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar {
+        border-radius: 4px;
+    }
+}
+.einvoice .navbar-header:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar-header:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .navbar-header:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar-header:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-header {
+        float: left;
+    }
+}
+.einvoice .navbar-collapse {
+    max-height: 340px;
+    padding-right: 15px;
+    padding-left: 15px;
+    overflow-x: visible;
+    border-top: 1px solid transparent;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    -webkit-overflow-scrolling: touch;
+}
+.einvoice .navbar-collapse:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar-collapse:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .navbar-collapse:before {
+    display: table;
+    content: " ";
+}
+.einvoice .navbar-collapse:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .navbar-collapse.in {
+    overflow-y: auto;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-collapse {
+        width: auto;
+        border-top: 0;
+        box-shadow: none;
+    }
+    .einvoice .navbar-collapse.collapse {
+        display: block !important;
+        height: auto !important;
+        padding-bottom: 0;
+        overflow: visible !important;
+    }
+    .einvoice .navbar-collapse.in {
+        overflow-y: visible;
+    }
+    .einvoice .navbar-collapse .navbar-nav.navbar-left:first-child {
+        margin-left: -15px;
+    }
+    .einvoice .navbar-collapse .navbar-nav.navbar-right:last-child {
+        margin-right: -15px;
+    }
+    .einvoice .navbar-collapse .navbar-text:last-child {
+        margin-right: 0;
+    }
+}
+.einvoice .container > .navbar-header, .einvoice .container > .navbar-collapse {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+@media (min-width: 768px) {
+    .einvoice .container > .navbar-header, .einvoice .container > .navbar-collapse {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+.einvoice .navbar-static-top {
+    border-width: 0 0 1px;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-static-top {
+        border-radius: 0;
+    }
+}
+.einvoice .navbar-fixed-top, .einvoice .navbar-fixed-bottom {
+    position: fixed;
+    right: 0;
+    left: 0;
+    border-width: 0 0 1px;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-fixed-top, .einvoice .navbar-fixed-bottom {
+        border-radius: 0;
+    }
+}
+.einvoice .navbar-fixed-top {
+    top: 0;
+    z-index: 1030;
+}
+.einvoice .navbar-fixed-bottom {
+    bottom: 0;
+    margin-bottom: 0;
+}
+.einvoice .navbar-brand {
+    float: left;
+    padding: 15px 15px;
+    font-size: 18px;
+    line-height: 20px;
+}
+.einvoice .navbar-brand:hover, .einvoice .navbar-brand:focus {
+    text-decoration: none;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar .navbar-brand {
+        margin-left: -15px;
+    }
+}
+.einvoice .navbar-toggle {
+    position: relative;
+    float: right;
+    padding: 9px 10px;
+    margin-top: 8px;
+    margin-right: 15px;
+    margin-bottom: 8px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+.einvoice .navbar-toggle .icon-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+}
+.einvoice .navbar-toggle .icon-bar + .icon-bar {
+    margin-top: 4px;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-toggle {
+        display: none;
+    }
+}
+.einvoice .navbar-nav {
+    margin: 7.5px -15px;
+}
+.einvoice .navbar-nav > a {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    line-height: 20px;
+}
+@media (max-width: 767px) {
+    .einvoice .navbar-nav .dropdown-menu {
+        position: static;
+        float: none;
+        width: auto;
+        margin-top: 0;
+        background-color: transparent;
+        border: 0;
+        box-shadow: none;
+    }
+    .einvoice .navbar-nav .dropdown-menu > a, .einvoice .navbar-nav .dropdown-menu .dropdown-header {
+        padding: 5px 15px 5px 25px;
+    }
+    .einvoice .navbar-nav .dropdown-menu > a {
+        line-height: 20px;
+    }
+    .einvoice .navbar-nav .dropdown-menu > a:hover, .einvoice .navbar-nav .dropdown-menu > a:focus {
+        background-image: none;
+    }
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-nav {
+        float: left;
+        margin: 0;
+    }
+    .einvoice .navbar-nav > li {
+        float: left;
+    }
+    .einvoice .navbar-nav > li > a {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-left {
+        float: left !important;
+    }
+    .einvoice .navbar-right {
+        float: right !important;
+    }
+}
+.einvoice .navbar-form {
+    padding: 10px 15px;
+    margin-top: 8px;
+    margin-right: -15px;
+    margin-bottom: 8px;
+    margin-left: -15px;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    -webkit-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 1px 0 rgba(255, 255, 255, 0.1);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-form .form-group {
+        display: inline-block;
+        margin-bottom: 0;
+        vertical-align: middle;
+    }
+    .einvoice .navbar-form .form-control {
+        display: inline-block;
+    }
+    .einvoice .navbar-form .radio, .einvoice .navbar-form .checkbox {
+        display: inline-block;
+        padding-left: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+    .einvoice .navbar-form .radio input[type="radio"], .einvoice .navbar-form .checkbox input[type="checkbox"] {
+        float: none;
+        margin-left: 0;
+    }
+}
+@media (max-width: 767px) {
+    .einvoice .navbar-form .form-group {
+        margin-bottom: 5px;
+    }
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-form {
+        width: auto;
+        padding-top: 0;
+        padding-bottom: 0;
+        margin-right: 0;
+        margin-left: 0;
+        border: 0;
+        -webkit-box-shadow: none;
+        box-shadow: none;
+    }
+}
+.einvoice .navbar-nav .dropdown-menu {
+    margin-top: 0;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .navbar-fixed-bottom .dropdown-menu {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.einvoice .navbar-nav.pull-right .dropdown-menu, .einvoice .navbar-nav > .dropdown-menu.pull-right {
+    right: 0;
+    left: auto;
+}
+.einvoice .navbar-btn {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+.einvoice .navbar-text {
+    float: left;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+@media (min-width: 768px) {
+    .einvoice .navbar-text {
+        margin-right: 15px;
+        margin-left: 15px;
+    }
+}
+.einvoice .navbar-default {
+    background-color: #f8f8f8;
+    border-color: #e7e7e7;
+}
+.einvoice .navbar-default .navbar-brand {
+    color: #777777;
+}
+.einvoice .navbar-default .navbar-brand:hover, .einvoice .navbar-default .navbar-brand:focus {
+    color: #5e5e5e;
+    background-color: transparent;
+}
+.einvoice .navbar-default .navbar-text {
+    color: #777777;
+}
+.einvoice .navbar-default .navbar-nav > li a {
+    color: #777777;
+}
+.einvoice .navbar-default .navbar-nav > li a:hover, .einvoice .navbar-default .navbar-nav > li a:focus {
+    color: #333333;
+    background-color: transparent;
+}
+.einvoice .navbar-default .navbar-nav > .active a {
+    color: #555555;
+    background-color: #e7e7e7;
+}
+.einvoice .navbar-default .navbar-nav > .active a:hover, .einvoice .navbar-default .navbar-nav > .active a:focus {
+    color: #555555;
+    background-color: #e7e7e7;
+}
+.einvoice .navbar-default .navbar-nav > .disabled a {
+    color: #cccccc;
+    background-color: transparent;
+}
+.einvoice .navbar-default .navbar-nav > .disabled a:hover, .einvoice .navbar-default .navbar-nav > .disabled a:focus {
+    color: #cccccc;
+    background-color: transparent;
+}
+.einvoice .navbar-default .navbar-toggle {
+    border-color: #dddddd;
+}
+.einvoice .navbar-default .navbar-toggle:hover, .einvoice .navbar-default .navbar-toggle:focus {
+    background-color: #dddddd;
+}
+.einvoice .navbar-default .navbar-toggle .icon-bar {
+    background-color: #cccccc;
+}
+.einvoice .navbar-default .navbar-collapse, .einvoice .navbar-default .navbar-form {
+    border-color: #e6e6e6;
+}
+.einvoice .navbar-default .navbar-nav > .dropdown a:hover .caret, .einvoice .navbar-default .navbar-nav > .dropdown a:focus .caret {
+    border-top-color: #333333;
+    border-bottom-color: #333333;
+}
+.einvoice .navbar-default .navbar-nav > .open a {
+    color: #555555;
+    background-color: #e7e7e7;
+}
+.einvoice .navbar-default .navbar-nav > .open a:hover, .einvoice .navbar-default .navbar-nav > .open a:focus {
+    color: #555555;
+    background-color: #e7e7e7;
+}
+.einvoice .navbar-default .navbar-nav > .open a .caret, .einvoice .navbar-default .navbar-nav > .open a:hover .caret, .einvoice .navbar-default .navbar-nav > .open a:focus .caret {
+    border-top-color: #555555;
+    border-bottom-color: #555555;
+}
+.einvoice .navbar-default .navbar-nav > .dropdown .caret {
+    border-top-color: #777777;
+    border-bottom-color: #777777;
+}
+.einvoice .navbar-default .navbar-link {
+    color: #777777;
+}
+.einvoice .navbar-default .navbar-link:hover {
+    color: #333333;
+}
+@media (max-width: 767px) {
+    .einvoice .navbar-default > li a {
+        color: #777777;
+    }
+    .einvoice .navbar-default > li a:hover, .einvoice .navbar-default > li a:focus {
+        color: #333333;
+        background-color: transparent;
+    }
+    .einvoice .navbar-default > .active a {
+        color: #555555;
+        background-color: #e7e7e7;
+    }
+    .einvoice .navbar-default > .active a:hover, .einvoice .navbar-default > .active a:focus {
+        color: #555555;
+        background-color: #e7e7e7;
+    }
+    .einvoice .navbar-default > .disabled a {
+        color: #cccccc;
+        background-color: transparent;
+    }
+    .einvoice .navbar-default > .disabled a:hover, .einvoice .navbar-default > .disabled a:focus {
+        color: #cccccc;
+        background-color: transparent;
+    }
+}
+.einvoice .navbar-inverse {
+    background-color: #222222;
+    border-color: #080808;
+}
+.einvoice .navbar-inverse .navbar-brand {
+    color: #999999;
+}
+.einvoice .navbar-inverse .navbar-brand:hover, .einvoice .navbar-inverse .navbar-brand:focus {
+    color: #ffffff;
+    background-color: transparent;
+}
+.einvoice .navbar-inverse .navbar-text {
+    color: #999999;
+}
+.einvoice .navbar-inverse .navbar-nav > li a {
+    color: #999999;
+}
+.einvoice .navbar-inverse .navbar-nav > li a:hover, .einvoice .navbar-inverse .navbar-nav > li a:focus {
+    color: #ffffff;
+    background-color: transparent;
+}
+.einvoice .navbar-inverse .navbar-nav > .active a {
+    color: #ffffff;
+    background-color: #080808;
+}
+.einvoice .navbar-inverse .navbar-nav > .active a:hover, .einvoice .navbar-inverse .navbar-nav > .active a:focus {
+    color: #ffffff;
+    background-color: #080808;
+}
+.einvoice .navbar-inverse .navbar-nav > .disabled a {
+    color: #444444;
+    background-color: transparent;
+}
+.einvoice .navbar-inverse .navbar-nav > .disabled a:hover, .einvoice .navbar-inverse .navbar-nav > .disabled a:focus {
+    color: #444444;
+    background-color: transparent;
+}
+.einvoice .navbar-inverse .navbar-toggle {
+    border-color: #333333;
+}
+.einvoice .navbar-inverse .navbar-toggle:hover, .einvoice .navbar-inverse .navbar-toggle:focus {
+    background-color: #333333;
+}
+.einvoice .navbar-inverse .navbar-toggle .icon-bar {
+    background-color: #ffffff;
+}
+.einvoice .navbar-inverse .navbar-collapse, .einvoice .navbar-inverse .navbar-form {
+    border-color: #101010;
+}
+.einvoice .navbar-inverse .navbar-nav > .open a {
+    color: #ffffff;
+    background-color: #080808;
+}
+.einvoice .navbar-inverse .navbar-nav > .open a:hover, .einvoice .navbar-inverse .navbar-nav > .open a:focus {
+    color: #ffffff;
+    background-color: #080808;
+}
+.einvoice .navbar-inverse .navbar-nav > .dropdown a:hover .caret {
+    border-top-color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+.einvoice .navbar-inverse .navbar-nav > .dropdown a .caret {
+    border-top-color: #999999;
+    border-bottom-color: #999999;
+}
+.einvoice .navbar-inverse .navbar-nav > .open a .caret, .einvoice .navbar-inverse .navbar-nav > .open a:hover .caret, .einvoice .navbar-inverse .navbar-nav > .open a:focus .caret {
+    border-top-color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+.einvoice .navbar-inverse .navbar-link {
+    color: #999999;
+}
+.einvoice .navbar-inverse .navbar-link:hover {
+    color: #ffffff;
+}
+@media (max-width: 767px) {
+    .einvoice .navbar-inverse > .dropdown-header {
+        border-color: #080808;
+    }
+    .einvoice .navbar-inverse > li a {
+        color: #999999;
+    }
+    .einvoice .navbar-inverse > li a:hover, .einvoice .navbar-inverse > li a:focus {
+        color: #ffffff;
+        background-color: transparent;
+    }
+    .einvoice .navbar-inverse > .active a {
+        color: #ffffff;
+        background-color: #080808;
+    }
+    .einvoice .navbar-inverse > .active a:hover, .einvoice .navbar-inverse > .active a:focus {
+        color: #ffffff;
+        background-color: #080808;
+    }
+    .einvoice .navbar-inverse > .disabled a {
+        color: #444444;
+        background-color: transparent;
+    }
+    .einvoice .navbar-inverse > .disabled a:hover, .einvoice .navbar-inverse > .disabled a:focus {
+        color: #444444;
+        background-color: transparent;
+    }
+}
+.einvoice .breadcrumb {
+    padding: 8px 15px;
+    margin-bottom: 20px;
+    list-style: none;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+.einvoice .breadcrumb > li {
+    display: inline-block;
+}
+.einvoice .breadcrumb > li + li:before {
+    padding: 0 5px;
+    color: #cccccc;
+    content: "/\00a0";
+}
+.einvoice .breadcrumb > .active {
+    color: #999999;
+}
+.einvoice .pagination {
+    display: inline-block;
+    padding-left: 0;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+.einvoice .pagination > li {
+    display: inline;
+}
+.einvoice .pagination > li > a, .einvoice .pagination > li > span {
+    position: relative;
+    float: left;
+    padding: 6px 12px;
+    margin-left: -1px;
+    line-height: 1.428571429;
+    text-decoration: none;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+.einvoice .pagination > li:first-child > a, .einvoice .pagination > li:first-child > span {
+    margin-left: 0;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+}
+.einvoice .pagination > li:last-child > a, .einvoice .pagination > li:last-child > span {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+.einvoice .pagination > li > a:hover, .einvoice .pagination > li > span:hover, .einvoice .pagination > li > a:focus, .einvoice .pagination > li > span:focus {
+    background-color: #eeeeee;
+}
+.einvoice .pagination > .active > a, .einvoice .pagination > .active > span, .einvoice .pagination > .active > a:hover, .einvoice .pagination > .active > span:hover, .einvoice .pagination > .active > a:focus, .einvoice .pagination > .active > span:focus {
+    z-index: 2;
+    color: #ffffff;
+    cursor: default;
+    background-color: #428bca;
+    border-color: #428bca;
+}
+.einvoice .pagination > .disabled > span {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+.einvoice .pagination > .disabled > a {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+.einvoice .pagination > .disabled > a:hover, .einvoice .pagination > .disabled > a:focus {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+    border-color: #dddddd;
+}
+.einvoice .pagination-lg li > a, .einvoice .pagination-lg li > span {
+    padding: 10px 16px;
+    font-size: 18px;
+}
+.einvoice .pagination-lg li:first-child > a, .einvoice .pagination-lg li:first-child > span {
+    border-bottom-left-radius: 6px;
+    border-top-left-radius: 6px;
+}
+.einvoice .pagination-lg li:last-child > a, .einvoice .pagination-lg li:last-child > span {
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+.einvoice .pagination-sm li > a, .einvoice .pagination-sm li > span {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+.einvoice .pagination-sm li:first-child > a, .einvoice .pagination-sm li:first-child > span {
+    border-bottom-left-radius: 3px;
+    border-top-left-radius: 3px;
+}
+.einvoice .pagination-sm li:last-child > a, .einvoice .pagination-sm li:last-child > span {
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+.einvoice .pager {
+    padding-left: 0;
+    margin: 20px 0;
+    text-align: center;
+    list-style: none;
+}
+.einvoice .pager:before {
+    display: table;
+    content: " ";
+}
+.einvoice .pager:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .pager:before {
+    display: table;
+    content: " ";
+}
+.einvoice .pager:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .pager li {
+    display: inline;
+}
+.einvoice .pager li > a, .einvoice .pager li > span {
+    display: inline-block;
+    padding: 5px 14px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+}
+.einvoice .pager li > a:hover, .einvoice .pager li > a:focus {
+    text-decoration: none;
+    background-color: #eeeeee;
+}
+.einvoice .pager .next > a, .einvoice .pager .next > span {
+    float: right;
+}
+.einvoice .pager .previous > a, .einvoice .pager .previous > span {
+    float: left;
+}
+.einvoice .pager .disabled > a {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+}
+.einvoice .pager .disabled > a:hover, .einvoice .pager .disabled > a:focus {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+}
+.einvoice .pager .disabled > span {
+    color: #999999;
+    cursor: not-allowed;
+    background-color: #ffffff;
+}
+.einvoice .label {
+    display: inline;
+    padding: .2em .6em .3em;
+    font-size: 75%;
+    font-weight: bold;
+    line-height: 1;
+    color: #ffffff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: .25em;
+}
+.einvoice .label[href]:hover, .einvoice .label[href]:focus {
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+.einvoice .label:empty {
+    display: none;
+}
+.einvoice .label-default {
+    background-color: #999999;
+}
+.einvoice .label-default[href]:hover, .einvoice .label-default[href]:focus {
+    background-color: #808080;
+}
+.einvoice .label-primary {
+    background-color: #428bca;
+}
+.einvoice .label-primary[href]:hover, .einvoice .label-primary[href]:focus {
+    background-color: #3071a9;
+}
+.einvoice .label-success {
+    background-color: #5cb85c;
+}
+.einvoice .label-success[href]:hover, .einvoice .label-success[href]:focus {
+    background-color: #449d44;
+}
+.einvoice .label-info {
+    background-color: #5bc0de;
+}
+.einvoice .label-info[href]:hover, .einvoice .label-info[href]:focus {
+    background-color: #31b0d5;
+}
+.einvoice .label-warning {
+    background-color: #f0ad4e;
+}
+.einvoice .label-warning[href]:hover, .einvoice .label-warning[href]:focus {
+    background-color: #ec971f;
+}
+.einvoice .label-danger {
+    background-color: #d9534f;
+}
+.einvoice .label-danger[href]:hover, .einvoice .label-danger[href]:focus {
+    background-color: #c9302c;
+}
+.einvoice .badge {
+    display: inline-block;
+    min-width: 10px;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: #ffffff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    background-color: #999999;
+    border-radius: 10px;
+}
+.einvoice .badge:empty {
+    display: none;
+}
+.einvoice a.badge:hover, .einvoice a.badge:focus {
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+.einvoice .btn .badge {
+    position: relative;
+    top: -1px;
+}
+.einvoice a.list-group-item.active .badge {
+    color: #428bca;
+    background-color: #ffffff;
+}
+.einvoice .nav-pills > .active .badge {
+    color: #428bca;
+    background-color: #ffffff;
+}
+.einvoice .nav-pills > li .badge {
+    margin-left: 3px;
+}
+.einvoice .jumbotron {
+    padding: 30px;
+    margin-bottom: 30px;
+    font-size: 21px;
+    font-weight: 200;
+    line-height: 2.1428571435;
+    color: inherit;
+    background-color: #eeeeee;
+}
+.einvoice .jumbotron h1 {
+    line-height: 1;
+    color: inherit;
+}
+.einvoice .jumbotron p {
+    line-height: 1.4;
+}
+.einvoice .container .jumbotron {
+    border-radius: 6px;
+}
+@media screen and (min-width: 768px) {
+    .einvoice .jumbotron {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+    .einvoice .container .jumbotron {
+        padding-right: 60px;
+        padding-left: 60px;
+    }
+    .einvoice .jumbotron h1 {
+        font-size: 63px;
+    }
+}
+.einvoice .thumbnail {
+    display: inline-block;
+    display: block;
+    height: auto;
+    max-width: 100%;
+    padding: 4px;
+    line-height: 1.428571429;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    -webkit-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+}
+.einvoice .thumbnail > img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+.einvoice a.thumbnail:hover, .einvoice a.thumbnail:focus {
+    border-color: #428bca;
+}
+.einvoice .thumbnail > img {
+    margin-right: auto;
+    margin-left: auto;
+}
+.einvoice .thumbnail .caption {
+    padding: 9px;
+    color: #333333;
+}
+.einvoice .alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+.einvoice .alert h4 {
+    margin-top: 0;
+    color: inherit;
+}
+.einvoice .alert .alert-link {
+    font-weight: bold;
+}
+.einvoice .alert > p, .einvoice .alert > ul {
+    margin-bottom: 0;
+}
+.einvoice .alert > p p {
+    margin-top: 5px;
+}
+.einvoice .alert-dismissable {
+    padding-right: 35px;
+}
+.einvoice .alert-dismissable .close {
+    position: relative;
+    top: -2px;
+    right: -21px;
+    color: inherit;
+}
+.einvoice .alert-success {
+    color: #468847;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+.einvoice .alert-success hr {
+    border-top-color: #c9e2b3;
+}
+.einvoice .alert-success .alert-link {
+    color: #356635;
+}
+.einvoice .alert-info {
+    color: #3a87ad;
+    background-color: #d9edf7;
+    border-color: #bce8f1;
+}
+.einvoice .alert-info hr {
+    border-top-color: #a6e1ec;
+}
+.einvoice .alert-info .alert-link {
+    color: #2d6987;
+}
+.einvoice .alert-warning {
+    color: #c09853;
+    background-color: #fcf8e3;
+    border-color: #fbeed5;
+}
+.einvoice .alert-warning hr {
+    border-top-color: #f8e5be;
+}
+.einvoice .alert-warning .alert-link {
+    color: #a47e3c;
+}
+.einvoice .alert-danger {
+    color: #b94a48;
+    background-color: #f2dede;
+    border-color: #eed3d7;
+}
+.einvoice .alert-danger hr {
+    border-top-color: #e6c1c7;
+}
+.einvoice .alert-danger .alert-link {
+    color: #953b39;
+}
+.einvoice .progress {
+    height: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.einvoice .progress-bar {
+    float: left;
+    width: 0;
+    height: 100%;
+    font-size: 12px;
+    color: #ffffff;
+    text-align: center;
+    background-color: #428bca;
+    -webkit-box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    -webkit-transition: width 0.6s ease;
+    transition: width 0.6s ease;
+}
+.einvoice .progress-striped .progress-bar {
+    background-image: -webkit-gradient(linear, 0 100%, 100% 0, color-stop(0.25, rgba(255, 255, 255, 0.15)), color-stop(0.25, transparent), color-stop(0.5, transparent), color-stop(0.5, rgba(255, 255, 255, 0.15)), color-stop(0.75, rgba(255, 255, 255, 0.15)), color-stop(0.75, transparent), to(transparent));
+    background-image: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-size: 40px 40px;
+}
+.einvoice .progress.active .progress-bar {
+    -webkit-animation: progress-bar-stripes 2s linear infinite;
+    -moz-animation: progress-bar-stripes 2s linear infinite;
+    -ms-animation: progress-bar-stripes 2s linear infinite;
+    -o-animation: progress-bar-stripes 2s linear infinite;
+    animation: progress-bar-stripes 2s linear infinite;
+}
+.einvoice .progress-bar-success {
+    background-color: #5cb85c;
+}
+.einvoice .progress-striped .progress-bar-success {
+    background-image: -webkit-gradient(linear, 0 100%, 100% 0, color-stop(0.25, rgba(255, 255, 255, 0.15)), color-stop(0.25, transparent), color-stop(0.5, transparent), color-stop(0.5, rgba(255, 255, 255, 0.15)), color-stop(0.75, rgba(255, 255, 255, 0.15)), color-stop(0.75, transparent), to(transparent));
+    background-image: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+}
+.einvoice .progress-bar-info {
+    background-color: #5bc0de;
+}
+.einvoice .progress-striped .progress-bar-info {
+    background-image: -webkit-gradient(linear, 0 100%, 100% 0, color-stop(0.25, rgba(255, 255, 255, 0.15)), color-stop(0.25, transparent), color-stop(0.5, transparent), color-stop(0.5, rgba(255, 255, 255, 0.15)), color-stop(0.75, rgba(255, 255, 255, 0.15)), color-stop(0.75, transparent), to(transparent));
+    background-image: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+}
+.einvoice .progress-bar-warning {
+    background-color: #f0ad4e;
+}
+.einvoice .progress-striped .progress-bar-warning {
+    background-image: -webkit-gradient(linear, 0 100%, 100% 0, color-stop(0.25, rgba(255, 255, 255, 0.15)), color-stop(0.25, transparent), color-stop(0.5, transparent), color-stop(0.5, rgba(255, 255, 255, 0.15)), color-stop(0.75, rgba(255, 255, 255, 0.15)), color-stop(0.75, transparent), to(transparent));
+    background-image: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+}
+.einvoice .progress-bar-danger {
+    background-color: #d9534f;
+}
+.einvoice .progress-striped .progress-bar-danger {
+    background-image: -webkit-gradient(linear, 0 100%, 100% 0, color-stop(0.25, rgba(255, 255, 255, 0.15)), color-stop(0.25, transparent), color-stop(0.5, transparent), color-stop(0.5, rgba(255, 255, 255, 0.15)), color-stop(0.75, rgba(255, 255, 255, 0.15)), color-stop(0.75, transparent), to(transparent));
+    background-image: -webkit-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: -moz-linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+}
+.einvoice .media, .einvoice .media-body {
+    overflow: hidden;
+    zoom: 1;
+}
+.einvoice .media {
+    margin-top: 15px;
+}
+.einvoice .media .media {
+    margin-top: 15px;
+}
+.einvoice .media:first-child {
+    margin-top: 0;
+}
+.einvoice .media-object {
+    display: block;
+}
+.einvoice .media-heading {
+    margin: 0 0 5px;
+}
+.einvoice .media > .pull-left {
+    margin-right: 10px;
+}
+.einvoice .media > .pull-right {
+    margin-left: 10px;
+}
+.einvoice .media-list {
+    padding-left: 0;
+    list-style: none;
+}
+.einvoice .list-group {
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+.einvoice .list-group-item {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: -1px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+.einvoice .list-group-item:first-child {
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+}
+.einvoice .list-group-item:last-child {
+    margin-bottom: 0;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+.einvoice .list-group-item > .badge {
+    float: right;
+}
+.einvoice .list-group-item > .badge + .badge {
+    margin-right: 5px;
+}
+.einvoice a.list-group-item {
+    color: #555555;
+}
+.einvoice a.list-group-item .list-group-item-heading {
+    color: #333333;
+}
+.einvoice a.list-group-item:hover, .einvoice a.list-group-item:focus {
+    text-decoration: none;
+    background-color: #f5f5f5;
+}
+.einvoice .list-group-item.active {
+    z-index: 2;
+    color: #ffffff;
+    background-color: #428bca;
+    border-color: #428bca;
+}
+.einvoice .list-group-item.active:hover, .einvoice .list-group-item.active:focus {
+    z-index: 2;
+    color: #ffffff;
+    background-color: #428bca;
+    border-color: #428bca;
+}
+.einvoice .list-group-item.active .list-group-item-heading, .einvoice .list-group-item.active:hover .list-group-item-heading, .einvoice .list-group-item.active:focus .list-group-item-heading {
+    color: inherit;
+}
+.einvoice .list-group-item.active .list-group-item-text, .einvoice .list-group-item.active:hover .list-group-item-text, .einvoice .list-group-item.active:focus .list-group-item-text {
+    color: #e1edf7;
+}
+.einvoice .list-group-item-heading {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.einvoice .list-group-item-text {
+    margin-bottom: 0;
+    line-height: 1.3;
+}
+.einvoice .panel {
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+.einvoice .panel-body {
+    padding: 15px;
+}
+.einvoice .panel-body:before {
+    display: table;
+    content: " ";
+}
+.einvoice .panel-body:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .panel-body:before {
+    display: table;
+    content: " ";
+}
+.einvoice .panel-body:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .panel .list-group {
+    margin-bottom: 0;
+}
+.einvoice .panel .list-group .list-group-item {
+    border-width: 1px 0;
+}
+.einvoice .panel .list-group .list-group-item:first-child {
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+.einvoice .panel .list-group .list-group-item:last-child {
+    border-bottom: 0;
+}
+.einvoice .panel-heading .list-group-item:first-child {
+    border-top-width: 0;
+}
+.einvoice .panel > .table {
+    margin-bottom: 0;
+}
+.einvoice .panel > .panel-body .table {
+    border-top: 1px solid #dddddd;
+}
+.einvoice .panel-heading {
+    padding: 10px 15px;
+    border-bottom: 1px solid transparent;
+    border-top-right-radius: 3px;
+    border-top-left-radius: 3px;
+}
+.einvoice .panel-title {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+.einvoice .panel-title > a {
+    color: inherit;
+}
+.einvoice .panel-footer {
+    padding: 10px 15px;
+    background-color: #f5f5f5;
+    border-top: 1px solid #dddddd;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+.einvoice .panel-group .panel {
+    margin-bottom: 0;
+    overflow: hidden;
+    border-radius: 4px;
+}
+.einvoice .panel-group .panel + .panel {
+    margin-top: 5px;
+}
+.einvoice .panel-group .panel-heading {
+    border-bottom: 0;
+}
+.einvoice .panel-group .panel-heading + .panel-body {
+    border-top: 1px solid #dddddd;
+}
+.einvoice .panel-group .panel-footer {
+    border-top: 0;
+}
+.einvoice .panel-group .panel-footer + .panel-body {
+    border-bottom: 1px solid #dddddd;
+}
+.einvoice .panel-default {
+    border-color: #dddddd;
+}
+.einvoice .panel-default > .panel-heading {
+    color: #333333;
+    background-color: #f5f5f5;
+    border-color: #dddddd;
+}
+.einvoice .panel-default > .panel-heading + .panel-body {
+    border-top-color: #dddddd;
+}
+.einvoice .panel-default > .panel-footer .panel-body {
+    border-bottom-color: #dddddd;
+}
+.einvoice .panel-primary {
+    border-color: #428bca;
+}
+.einvoice .panel-primary > .panel-heading {
+    color: #ffffff !important;
+    background-color: #428bca;
+    border-color: #428bca;
+}
+.einvoice .panel-primary > .panel-heading + .panel-body {
+    border-top-color: #428bca;
+}
+.einvoice .panel-primary > .panel-footer .panel-body {
+    border-bottom-color: #428bca;
+}
+.einvoice .panel-success {
+    border-color: #d6e9c6;
+}
+.einvoice .panel-success > .panel-heading {
+    color: #468847;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+.einvoice .panel-success > .panel-heading + .panel-body {
+    border-top-color: #d6e9c6;
+}
+.einvoice .panel-success > .panel-footer .panel-body {
+    border-bottom-color: #d6e9c6;
+}
+.einvoice .panel-warning {
+    border-color: #fbeed5;
+}
+.einvoice .panel-warning > .panel-heading {
+    color: #c09853;
+    background-color: #fcf8e3;
+    border-color: #fbeed5;
+}
+.einvoice .panel-warning > .panel-heading + .panel-body {
+    border-top-color: #fbeed5;
+}
+.einvoice .panel-warning > .panel-footer .panel-body {
+    border-bottom-color: #fbeed5;
+}
+.einvoice .panel-danger {
+    border-color: #eed3d7;
+}
+.einvoice .panel-danger > .panel-heading {
+    color: #b94a48;
+    background-color: #f2dede;
+    border-color: #eed3d7;
+}
+.einvoice .panel-danger > .panel-heading + .panel-body {
+    border-top-color: #eed3d7;
+}
+.einvoice .panel-danger > .panel-footer .panel-body {
+    border-bottom-color: #eed3d7;
+}
+.einvoice .panel-info {
+    border-color: #bce8f1;
+}
+.einvoice .panel-info > .panel-heading {
+    color: #3a87ad;
+    background-color: #d9edf7;
+    border-color: #bce8f1;
+}
+.einvoice .panel-info > .panel-heading + .panel-body {
+    border-top-color: #bce8f1;
+}
+.einvoice .panel-info > .panel-footer .panel-body {
+    border-bottom-color: #bce8f1;
+}
+.einvoice .well {
+    min-height: 20px;
+    padding: 19px;
+    margin-bottom: 20px;
+    background-color: #f5f5f5;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+.einvoice .well blockquote {
+    border-color: #ddd;
+    border-color: rgba(0, 0, 0, 0.15);
+}
+.einvoice .well-lg {
+    padding: 24px;
+    border-radius: 6px;
+}
+.einvoice .well-sm {
+    padding: 9px;
+    border-radius: 3px;
+}
+.einvoice .close {
+    float: right;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1;
+    color: #000000;
+    text-shadow: 0 1px 0 #ffffff;
+    opacity: 0.2;
+    filter: alpha(opacity=20);
+}
+.einvoice .close:hover, .einvoice .close:focus {
+    color: #000000;
+    text-decoration: none;
+    cursor: pointer;
+    opacity: 0.5;
+    filter: alpha(opacity=50);
+}
+.einvoice button.close {
+    padding: 0;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    -webkit-appearance: none;
+}
+.einvoice .modal-open {
+    overflow: hidden;
+}
+.einvoice body.modal-open {
+    margin-right: 15px;
+}
+.einvoice .modal-open .navbar-fixed-top, .einvoice .modal-open .navbar-fixed-bottom {
+    margin-right: 15px;
+}
+.einvoice .modal {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1040;
+    display: none;
+    overflow: auto;
+    overflow-y: scroll;
+}
+.einvoice .modal.fade .modal-dialog {
+    -webkit-transform: translate(0, -25%);
+    -ms-transform: translate(0, -25%);
+    transform: translate(0, -25%);
+    -webkit-transition: -webkit-transform 0.3s ease-out;
+    -moz-transition: -moz-transform 0.3s ease-out;
+    -o-transition: -o-transform 0.3s ease-out;
+    transition: transform 0.3s ease-out;
+}
+.einvoice .modal.in .modal-dialog {
+    -webkit-transform: translate(0, 0);
+    -ms-transform: translate(0, 0);
+    transform: translate(0, 0);
+}
+.einvoice .modal-dialog {
+    z-index: 1050;
+    width: auto;
+    padding: 10px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.einvoice .modal-content {
+    position: relative;
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    outline: none;
+    -webkit-box-shadow: 0 3px 9px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.5);
+    background-clip: padding-box;
+}
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1030;
+    background-color: #000000;
+}
+.modal-backdrop.fade {
+    opacity: 0;
+    filter: alpha(opacity=0);
+}
+.modal-backdrop.in {
+    opacity: 0.5;
+    filter: alpha(opacity=50);
+}
+.einvoice .modal-header {
+    min-height: 16.428571429px;
+    padding: 15px;
+    border-bottom: 1px solid #e5e5e5;
+}
+.einvoice .modal-header .close {
+    margin-top: -2px;
+}
+.einvoice .modal-title {
+    margin: 0;
+    line-height: 1.428571429;
+}
+.einvoice .modal-body {
+    position: relative;
+    padding: 20px;
+}
+.einvoice .modal-footer {
+    padding: 19px 20px 20px;
+    margin-top: 15px;
+    text-align: right;
+    border-top: 1px solid #e5e5e5;
+}
+.einvoice .modal-footer:before {
+    display: table;
+    content: " ";
+}
+.einvoice .modal-footer:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .modal-footer:before {
+    display: table;
+    content: " ";
+}
+.einvoice .modal-footer:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .modal-footer .btn .btn {
+    margin-bottom: 0;
+    margin-left: 5px;
+}
+.einvoice .modal-footer .btn-group .btn {
+    margin-left: -1px;
+}
+.einvoice .modal-footer .btn-block .btn-block {
+    margin-left: 0;
+}
+@media screen and (min-width: 768px) {
+    .einvoice .modal-dialog {
+        right: auto;
+        left: 50%;
+        width: 600px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .einvoice .modal-content {
+        -webkit-box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    }
+    .ei.bootstrap .modal-sm {
+        width: 300px;
+    }
+}
+@media (min-width: 992px) {
+    .ei.bootstrap .modal-lg {
+        width: 900px;
+    }
+}
+.einvoice .tooltip {
+    position: absolute;
+    z-index: 1030;
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+    opacity: 0;
+    filter: alpha(opacity=0);
+    visibility: visible;
+}
+.einvoice .tooltip.in {
+    opacity: 0.9;
+    filter: alpha(opacity=90);
+}
+.einvoice .tooltip.top {
+    padding: 5px 0;
+    margin-top: -3px;
+}
+.einvoice .tooltip.right {
+    padding: 0 5px;
+    margin-left: 3px;
+}
+.einvoice .tooltip.bottom {
+    padding: 5px 0;
+    margin-top: 3px;
+}
+.einvoice .tooltip.left {
+    padding: 0 5px;
+    margin-left: -3px;
+}
+.einvoice .tooltip-inner {
+    max-width: 200px;
+    padding: 3px 8px;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    background-color: #000000;
+    border-radius: 4px;
+}
+.einvoice .tooltip-arrow {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-color: transparent;
+    border-style: solid;
+}
+.einvoice .tooltip.top .tooltip-arrow {
+    bottom: 0;
+    left: 50%;
+    margin-left: -5px;
+    border-top-color: #000000;
+    border-width: 5px 5px 0;
+}
+.einvoice .tooltip.top-left .tooltip-arrow {
+    bottom: 0;
+    left: 5px;
+    border-top-color: #000000;
+    border-width: 5px 5px 0;
+}
+.einvoice .tooltip.top-right .tooltip-arrow {
+    right: 5px;
+    bottom: 0;
+    border-top-color: #000000;
+    border-width: 5px 5px 0;
+}
+.einvoice .tooltip.right .tooltip-arrow {
+    top: 50%;
+    left: 0;
+    margin-top: -5px;
+    border-right-color: #000000;
+    border-width: 5px 5px 5px 0;
+}
+.einvoice .tooltip.left .tooltip-arrow {
+    top: 50%;
+    right: 0;
+    margin-top: -5px;
+    border-left-color: #000000;
+    border-width: 5px 0 5px 5px;
+}
+.einvoice .tooltip.bottom .tooltip-arrow {
+    top: 0;
+    left: 50%;
+    margin-left: -5px;
+    border-bottom-color: #000000;
+    border-width: 0 5px 5px;
+}
+.einvoice .tooltip.bottom-left .tooltip-arrow {
+    top: 0;
+    left: 5px;
+    border-bottom-color: #000000;
+    border-width: 0 5px 5px;
+}
+.einvoice .tooltip.bottom-right .tooltip-arrow {
+    top: 0;
+    right: 5px;
+    border-bottom-color: #000000;
+    border-width: 0 5px 5px;
+}
+.einvoice .popover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1010;
+    display: none;
+    max-width: 276px;
+    padding: 1px;
+    text-align: left;
+    white-space: normal;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    -webkit-box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    background-clip: padding-box;
+}
+.einvoice .popover.top {
+    margin-top: -10px;
+}
+.einvoice .popover.right {
+    margin-left: 10px;
+}
+.einvoice .popover.bottom {
+    margin-top: 10px;
+}
+.einvoice .popover.left {
+    margin-left: -10px;
+}
+.einvoice .popover-title {
+    padding: 8px 14px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 18px;
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #ebebeb;
+    border-radius: 5px 5px 0 0;
+}
+.einvoice .popover-content {
+    padding: 9px 14px;
+}
+.einvoice .popover .arrow {
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    border-color: transparent;
+    border-style: solid;
+    border-width: 11px;
+}
+.einvoice .popover .arrow:after {
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    border-color: transparent;
+    border-style: solid;
+    border-width: 10px;
+    content: "";
+}
+.einvoice .popover.top .arrow {
+    bottom: -11px;
+    left: 50%;
+    margin-left: -11px;
+    border-top-color: #999999;
+    border-top-color: rgba(0, 0, 0, 0.25);
+    border-bottom-width: 0;
+}
+.einvoice .popover.top .arrow:after {
+    bottom: 1px;
+    margin-left: -10px;
+    border-top-color: #ffffff;
+    border-bottom-width: 0;
+    content: " ";
+}
+.einvoice .popover.right .arrow {
+    top: 50%;
+    left: -11px;
+    margin-top: -11px;
+    border-right-color: #999999;
+    border-right-color: rgba(0, 0, 0, 0.25);
+    border-left-width: 0;
+}
+.einvoice .popover.right .arrow:after {
+    bottom: -10px;
+    left: 1px;
+    border-right-color: #ffffff;
+    border-left-width: 0;
+    content: " ";
+}
+.einvoice .popover.bottom .arrow {
+    top: -11px;
+    left: 50%;
+    margin-left: -11px;
+    border-bottom-color: #999999;
+    border-bottom-color: rgba(0, 0, 0, 0.25);
+    border-top-width: 0;
+}
+.einvoice .popover.bottom .arrow:after {
+    top: 1px;
+    margin-left: -10px;
+    border-bottom-color: #ffffff;
+    border-top-width: 0;
+    content: " ";
+}
+.einvoice .popover.left .arrow {
+    top: 50%;
+    right: -11px;
+    margin-top: -11px;
+    border-left-color: #999999;
+    border-left-color: rgba(0, 0, 0, 0.25);
+    border-right-width: 0;
+}
+.einvoice .popover.left .arrow:after {
+    right: 1px;
+    bottom: -10px;
+    border-left-color: #ffffff;
+    border-right-width: 0;
+    content: " ";
+}
+.einvoice .carousel {
+    position: relative;
+}
+.einvoice .carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+.einvoice .carousel-inner > .item {
+    position: relative;
+    display: none;
+    -webkit-transition: 0.6s ease-in-out left;
+    transition: 0.6s ease-in-out left;
+}
+.einvoice .carousel-inner > .item > img, .einvoice .carousel-inner > .item > a img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+    line-height: 1;
+}
+.einvoice .carousel-inner > .active, .einvoice .carousel-inner > .next, .einvoice .carousel-inner > .prev {
+    display: block;
+}
+.einvoice .carousel-inner > .active {
+    left: 0;
+}
+.einvoice .carousel-inner > .next, .einvoice .carousel-inner > .prev {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+.einvoice .carousel-inner > .next {
+    left: 100%;
+}
+.einvoice .carousel-inner > .prev {
+    left: -100%;
+}
+.einvoice .carousel-inner > .next.left, .einvoice .carousel-inner > .prev.right {
+    left: 0;
+}
+.einvoice .carousel-inner > .active.left {
+    left: -100%;
+}
+.einvoice .carousel-inner > .active.right {
+    left: 100%;
+}
+.einvoice .carousel-control {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 15%;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+    opacity: 0.5;
+    filter: alpha(opacity=50);
+}
+.einvoice .carousel-control.left {
+    background-image: -webkit-gradient(linear, 0 top, 100% top, from(rgba(0, 0, 0, 0.5)), to(rgba(0, 0, 0, 0)));
+    background-image: -webkit-linear-gradient(left, color-stop(rgba(0, 0, 0, 0.5) 0), color-stop(rgba(0, 0, 0, 0) 100%));
+    background-image: -moz-linear-gradient(left, rgba(0, 0, 0, 0.5) 0, rgba(0, 0, 0, 0) 100%);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5) 0, rgba(0, 0, 0, 0) 100%);
+    background-repeat: repeat-x;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#80000000', endColorstr='#00000000', GradientType=1);
+}
+.einvoice .carousel-control.right {
+    right: 0;
+    left: auto;
+    background-image: -webkit-gradient(linear, 0 top, 100% top, from(rgba(0, 0, 0, 0)), to(rgba(0, 0, 0, 0.5)));
+    background-image: -webkit-linear-gradient(left, color-stop(rgba(0, 0, 0, 0) 0), color-stop(rgba(0, 0, 0, 0.5) 100%));
+    background-image: -moz-linear-gradient(left, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.5) 100%);
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0.5) 100%);
+    background-repeat: repeat-x;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00000000', endColorstr='#80000000', GradientType=1);
+}
+.einvoice .carousel-control:hover, .einvoice .carousel-control:focus {
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0.9;
+    filter: alpha(opacity=90);
+}
+.einvoice .carousel-control .icon-prev, .einvoice .carousel-control .icon-next, .einvoice .carousel-control .glyphicon-chevron-left, .einvoice .carousel-control .glyphicon-chevron-right {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 5;
+    display: inline-block;
+}
+.einvoice .carousel-control .icon-prev, .einvoice .carousel-control .icon-next {
+    width: 20px;
+    height: 20px;
+    margin-top: -10px;
+    margin-left: -10px;
+    font-family: serif;
+}
+.einvoice .carousel-control .icon-prev:before {
+    content: '\2039';
+}
+.einvoice .carousel-control .icon-next:before {
+    content: '\203a';
+}
+.einvoice .carousel-indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    z-index: 15;
+    width: 60%;
+    padding-left: 0;
+    margin-left: -30%;
+    text-align: center;
+    list-style: none;
+}
+.einvoice .carousel-indicators li {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 1px;
+    text-indent: -999px;
+    cursor: pointer;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+}
+.einvoice .carousel-indicators .active {
+    width: 12px;
+    height: 12px;
+    margin: 0;
+    background-color: #ffffff;
+}
+.einvoice .carousel-caption {
+    position: absolute;
+    right: 15%;
+    bottom: 20px;
+    left: 15%;
+    z-index: 10;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.einvoice .carousel-caption .btn {
+    text-shadow: none;
+}
+@media screen and (min-width: 768px) {
+    .einvoice .carousel-control .icon-prev, .einvoice .carousel-control .icon-next {
+        width: 30px;
+        height: 30px;
+        margin-top: -15px;
+        margin-left: -15px;
+        font-size: 30px;
+    }
+    .einvoice .carousel-caption {
+        right: 20%;
+        left: 20%;
+        padding-bottom: 30px;
+    }
+    .einvoice .carousel-indicators {
+        bottom: 20px;
+    }
+}
+.einvoice .clearfix:before {
+    display: table;
+    content: " ";
+}
+.einvoice .clearfix:after {
+    display: table;
+    content: " ";
+    clear: both;
+}
+.einvoice .pull-right {
+    float: right !important;
+}
+.einvoice .pull-left {
+    float: left !important;
+}
+.einvoice .hide {
+    display: none !important;
+}
+.einvoice .show {
+    display: block !important;
+}
+.einvoice .invisible {
+    visibility: hidden;
+}
+.einvoice .text-hide {
+    font: 0/0 a;
+    color: transparent;
+    text-shadow: none;
+    background-color: transparent;
+    border: 0;
+}
+.einvoice .affix {
+    position: fixed;
+}
+@media screen and (max-width: 400px) {
+    .einvoice {
+        @-ms-viewport {
+            width: 320px;
+        }
+
+    }
+}
+.einvoice .hidden {
+    display: none !important;
+    visibility: hidden !important;
+}
+.einvoice .visible-xs, .einvoice tr.visible-xs, .einvoice th.visible-xs, .einvoice td.visible-xs, .einvoice .visible-sm, .einvoice tr.visible-sm, .einvoice th.visible-sm, .einvoice td.visible-sm, .einvoice .visible-md, .einvoice tr.visible-md, .einvoice th.visible-md, .einvoice td.visible-md, .einvoice .visible-lg, .einvoice tr.visible-lg, .einvoice th.visible-lg, .einvoice td.visible-lg {
+    display: none !important;
+}
+@media (max-width: 767px) {
+    .einvoice .visible-xs {
+        display: block !important;
+    }
+    .einvoice tr.visible-xs {
+        display: table-row !important;
+    }
+    .einvoice th.visible-xs, .einvoice td.visible-xs {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .visible-xs.visible-sm {
+        display: block !important;
+    }
+    .einvoice tr.visible-xs.visible-sm {
+        display: table-row !important;
+    }
+    .einvoice th.visible-xs.visible-sm, .einvoice td.visible-xs.visible-sm {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .visible-xs.visible-md {
+        display: block !important;
+    }
+    .einvoice tr.visible-xs.visible-md {
+        display: table-row !important;
+    }
+    .einvoice th.visible-xs.visible-md, .einvoice td.visible-xs.visible-md {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .visible-xs.visible-lg {
+        display: block !important;
+    }
+    .einvoice tr.visible-xs.visible-lg {
+        display: table-row !important;
+    }
+    .einvoice th.visible-xs.visible-lg, .einvoice td.visible-xs.visible-lg {
+        display: table-cell !important;
+    }
+}
+@media (max-width: 767px) {
+    .einvoice .visible-sm.visible-xs {
+        display: block !important;
+    }
+    .einvoice tr.visible-sm.visible-xs {
+        display: table-row !important;
+    }
+    .einvoice th.visible-sm.visible-xs, .einvoice td.visible-sm.visible-xs {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .visible-sm {
+        display: block !important;
+    }
+    .einvoice tr.visible-sm {
+        display: table-row !important;
+    }
+    .einvoice th.visible-sm, .einvoice td.visible-sm {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .visible-sm.visible-md {
+        display: block !important;
+    }
+    .einvoice tr.visible-sm.visible-md {
+        display: table-row !important;
+    }
+    .einvoice th.visible-sm.visible-md, .einvoice td.visible-sm.visible-md {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .visible-sm.visible-lg {
+        display: block !important;
+    }
+    .einvoice tr.visible-sm.visible-lg {
+        display: table-row !important;
+    }
+    .einvoice th.visible-sm.visible-lg, .einvoice td.visible-sm.visible-lg {
+        display: table-cell !important;
+    }
+}
+@media (max-width: 767px) {
+    .einvoice .visible-md.visible-xs {
+        display: block !important;
+    }
+    .einvoice tr.visible-md.visible-xs {
+        display: table-row !important;
+    }
+    .einvoice th.visible-md.visible-xs, .einvoice td.visible-md.visible-xs {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .visible-md.visible-sm {
+        display: block !important;
+    }
+    .einvoice tr.visible-md.visible-sm {
+        display: table-row !important;
+    }
+    .einvoice th.visible-md.visible-sm, .einvoice td.visible-md.visible-sm {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .visible-md {
+        display: block !important;
+    }
+    .einvoice tr.visible-md {
+        display: table-row !important;
+    }
+    .einvoice th.visible-md, .einvoice td.visible-md {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .visible-md.visible-lg {
+        display: block !important;
+    }
+    .einvoice tr.visible-md.visible-lg {
+        display: table-row !important;
+    }
+    .einvoice th.visible-md.visible-lg, .einvoice td.visible-md.visible-lg {
+        display: table-cell !important;
+    }
+}
+@media (max-width: 767px) {
+    .einvoice .visible-lg.visible-xs {
+        display: block !important;
+    }
+    .einvoice tr.visible-lg.visible-xs {
+        display: table-row !important;
+    }
+    .einvoice th.visible-lg.visible-xs, .einvoice td.visible-lg.visible-xs {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .visible-lg.visible-sm {
+        display: block !important;
+    }
+    .einvoice tr.visible-lg.visible-sm {
+        display: table-row !important;
+    }
+    .einvoice th.visible-lg.visible-sm, .einvoice td.visible-lg.visible-sm {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .visible-lg.visible-md {
+        display: block !important;
+    }
+    .einvoice tr.visible-lg.visible-md {
+        display: table-row !important;
+    }
+    .einvoice th.visible-lg.visible-md, .einvoice td.visible-lg.visible-md {
+        display: table-cell !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .visible-lg {
+        display: block !important;
+    }
+    .einvoice tr.visible-lg {
+        display: table-row !important;
+    }
+    .einvoice th.visible-lg, .einvoice td.visible-lg {
+        display: table-cell !important;
+    }
+}
+.einvoice .hidden-xs {
+    display: block !important;
+}
+.einvoice tr.hidden-xs {
+    display: table-row !important;
+}
+.einvoice th.hidden-xs, .einvoice td.hidden-xs {
+    display: table-cell !important;
+}
+@media (max-width: 767px) {
+    .einvoice .hidden-xs, .einvoice tr.hidden-xs, .einvoice th.hidden-xs, .einvoice td.hidden-xs {
+        display: none !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .hidden-xs.hidden-sm, .einvoice tr.hidden-xs.hidden-sm, .einvoice th.hidden-xs.hidden-sm, .einvoice td.hidden-xs.hidden-sm {
+        display: none !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .hidden-xs.hidden-md, .einvoice tr.hidden-xs.hidden-md, .einvoice th.hidden-xs.hidden-md, .einvoice td.hidden-xs.hidden-md {
+        display: none !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .hidden-xs.hidden-lg, .einvoice tr.hidden-xs.hidden-lg, .einvoice th.hidden-xs.hidden-lg, .einvoice td.hidden-xs.hidden-lg {
+        display: none !important;
+    }
+}
+.einvoice .hidden-sm {
+    display: block !important;
+}
+.einvoice tr.hidden-sm {
+    display: table-row !important;
+}
+.einvoice th.hidden-sm, .einvoice td.hidden-sm {
+    display: table-cell !important;
+}
+@media (max-width: 767px) {
+    .einvoice .hidden-sm.hidden-xs, .einvoice tr.hidden-sm.hidden-xs, .einvoice th.hidden-sm.hidden-xs, .einvoice td.hidden-sm.hidden-xs {
+        display: none !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .hidden-sm, .einvoice tr.hidden-sm, .einvoice th.hidden-sm, .einvoice td.hidden-sm {
+        display: none !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .hidden-sm.hidden-md, .einvoice tr.hidden-sm.hidden-md, .einvoice th.hidden-sm.hidden-md, .einvoice td.hidden-sm.hidden-md {
+        display: none !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .hidden-sm.hidden-lg, .einvoice tr.hidden-sm.hidden-lg, .einvoice th.hidden-sm.hidden-lg, .einvoice td.hidden-sm.hidden-lg {
+        display: none !important;
+    }
+}
+.einvoice .hidden-md {
+    display: block !important;
+}
+.einvoice tr.hidden-md {
+    display: table-row !important;
+}
+.einvoice th.hidden-md, .einvoice td.hidden-md {
+    display: table-cell !important;
+}
+@media (max-width: 767px) {
+    .einvoice .hidden-md.hidden-xs, .einvoice tr.hidden-md.hidden-xs, .einvoice th.hidden-md.hidden-xs, .einvoice td.hidden-md.hidden-xs {
+        display: none !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .hidden-md.hidden-sm, .einvoice tr.hidden-md.hidden-sm, .einvoice th.hidden-md.hidden-sm, .einvoice td.hidden-md.hidden-sm {
+        display: none !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .hidden-md, .einvoice tr.hidden-md, .einvoice th.hidden-md, .einvoice td.hidden-md {
+        display: none !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .hidden-md.hidden-lg, .einvoice tr.hidden-md.hidden-lg, .einvoice th.hidden-md.hidden-lg, .einvoice td.hidden-md.hidden-lg {
+        display: none !important;
+    }
+}
+.einvoice .hidden-lg {
+    display: block !important;
+}
+.einvoice tr.hidden-lg {
+    display: table-row !important;
+}
+.einvoice th.hidden-lg, .einvoice td.hidden-lg {
+    display: table-cell !important;
+}
+@media (max-width: 767px) {
+    .einvoice .hidden-lg.hidden-xs, .einvoice tr.hidden-lg.hidden-xs, .einvoice th.hidden-lg.hidden-xs, .einvoice td.hidden-lg.hidden-xs {
+        display: none !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .hidden-lg.hidden-sm, .einvoice tr.hidden-lg.hidden-sm, .einvoice th.hidden-lg.hidden-sm, .einvoice td.hidden-lg.hidden-sm {
+        display: none !important;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .hidden-lg.hidden-md, .einvoice tr.hidden-lg.hidden-md, .einvoice th.hidden-lg.hidden-md, .einvoice td.hidden-lg.hidden-md {
+        display: none !important;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .hidden-lg, .einvoice tr.hidden-lg, .einvoice th.hidden-lg, .einvoice td.hidden-lg {
+        display: none !important;
+    }
+}
+.einvoice .visible-print, .einvoice tr.visible-print, .einvoice th.visible-print, .einvoice td.visible-print {
+    display: none !important;
+}
+@media print {
+    .einvoice .visible-print {
+        display: block !important;
+    }
+    .einvoice tr.visible-print {
+        display: table-row !important;
+    }
+    .einvoice th.visible-print, .einvoice td.visible-print {
+        display: table-cell !important;
+    }
+    .einvoice .hidden-print, .einvoice tr.hidden-print, .einvoice th.hidden-print, .einvoice td.hidden-print {
+        display: none !important;
+    }
+}
+
+/*TEXT ALIGN*/
+
+.einvoice .text-left-not-xs, .text-left-not-sm, .text-left-not-md, .text-left-not-lg {
+    text-align: left;
+}
+.einvoice .text-center-not-xs, .text-center-not-sm, .text-center-not-md, .text-center-not-lg {
+    text-align: center;
+}
+.einvoice .text-right-not-xs, .text-right-not-sm, .text-right-not-md, .text-right-not-lg {
+    text-align: right;
+}
+.einvoice .text-justify-not-xs, .text-justify-not-sm, .text-justify-not-md, .text-justify-not-lg {
+    text-align: justify;
+}
+
+@media (max-width: 767px) {
+    .einvoice .text-left-not-xs, .text-center-not-xs, .text-right-not-xs, .text-justify-not-xs {
+        text-align: inherit;
+    }
+    .einvoice .text-left-xs {
+        text-align: left;
+    }
+    .einvoice .text-center-xs {
+        text-align: center;
+    }
+    .einvoice .text-right-xs {
+        text-align: right;
+    }
+    .einvoice .text-justify-xs {
+        text-align: justify;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .einvoice .text-left-not-sm, .text-center-not-sm, .text-right-not-sm, .text-justify-not-sm {
+        text-align: inherit;
+    }
+    .einvoice .text-left-sm {
+        text-align: left;
+    }
+    .einvoice .text-center-sm {
+        text-align: center;
+    }
+    .einvoice .text-right-sm {
+        text-align: right;
+    }
+    .einvoice .text-justify-sm {
+        text-align: justify;
+    }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .einvoice .text-left-not-md, .text-center-not-md, .text-right-not-md, .text-justify-not-md {
+        text-align: inherit;
+    }
+    .einvoice .text-left-md {
+        text-align: left;
+    }
+    .einvoice .text-center-md {
+        text-align: center;
+    }
+    .einvoice .text-right-md {
+        text-align: right;
+    }
+    .einvoice .text-justify-md {
+        text-align: justify;
+    }
+}
+@media (min-width: 1200px) {
+    .einvoice .text-left-not-lg, .text-center-not-lg, .text-right-not-lg, .text-justify-not-lg {
+        text-align: inherit;
+    }
+    .einvoice .text-left-lg {
+        text-align: left;
+    }
+    .einvoice .text-center-lg {
+        text-align: center;
+    }
+    .einvoice .text-right-lg {
+        text-align: right;
+    }
+    .einvoice .text-justify-lg {
+        text-align: justify;
+    }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>psitclean</name>
+    <displayName><![CDATA[PS IT Advanced Clean URLs]]></displayName>
+    <version><![CDATA[1.0.2]]></version>
+    <description><![CDATA[This module generates clean urls and increases SEO value of your Prestashop Store.]]></description>
+    <author><![CDATA[PS IT Solution]]></author>
+    <tab><![CDATA[seo]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>
